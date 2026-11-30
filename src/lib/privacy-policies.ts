@@ -4328,6 +4328,85 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "kioskly",
+    name: "Kioskly",
+    updated: "November 2026",
+    description:
+      "What Kioskly, the kiosk browser and web dashboard display for Fire TV and tablets, does and does not collect. It has no accounts, no analytics and collects nothing; it only loads the web pages you add.",
+    intro:
+      "Kioskly shows web pages you choose (a dashboard, a menu, a website, a page on your home network) full screen on a TV or tablet, all day, reloading them and letting them take turns. It has no accounts and collects nothing. This page sets out exactly what the app keeps on the device, what it loads, and why.",
+    sections: [
+      {
+        title: "What Kioskly Collects",
+        content: [
+          "Nothing. Kioskly has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it, and never sees which pages you show.",
+        ],
+      },
+      {
+        title: "What Stays On Your Device",
+        content: [
+          "The app keeps in its own private storage on the TV, tablet or phone it runs on: your list of pages (their names, web addresses, zoom, reload time, colour) and your settings (pages taking turns, night hours, clock, wallpaper, language). If you set a PIN lock, only a salted hash of it is stored, never the PIN itself.",
+          "None of this leaves the device. It is excluded from the device's cloud backup, and uninstalling the app deletes all of it.",
+        ],
+      },
+      {
+        title: "The Web Pages You Add",
+        content: [
+          "Kioskly is a browser: it loads each page you add directly from that page's own website or device, like any web browser does. Those websites receive what any browser sends them (such as your IP address) and may set cookies, for example to keep you signed in to a dashboard. Their own privacy policies apply to what they collect. Kioskly adds nothing to those requests and reads nothing from the pages.",
+          "Cookies and site data stay in the app's private storage on your device. Settings > About > Sign out of all sites removes them at any time. Pages cannot use the camera, microphone or location: Kioskly refuses those requests. Pages with an invalid security certificate are not opened.",
+        ],
+      },
+      {
+        title: "The Phone Page",
+        content: [
+          "Optionally, the screen shows a QR code that opens a small page on a phone, to type web addresses and choose the page on screen. That page is served by the TV or tablet itself over your own Wi-Fi network, under a secret address only the QR code knows. Nothing passes through any server of ours; it works only while Kioskly is open.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet access only: to load the pages you add and to serve the phone page on your own network. Kioskly asks for no storage, camera, microphone, contacts, location or phone permissions.",
+        ],
+      },
+      {
+        title: "Built-in Content",
+        content: [
+          "The demo dashboard is part of the app and works offline. The example pages added on first start (time.is and NASA's Astronomy Picture of the Day) are public websites that load from their own servers; you can delete them. The wallpapers are public-domain or CC0 photos from Wikimedia Commons.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate on Amazon and More apps open the Amazon Appstore, and Privacy policy opens this page (on a TV it shows a QR code for your phone). They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Kioskly is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Kioskly is a general-audience tool for home and business screens and is not directed at children. It collects no data from anyone. The PIN lock lets an adult keep the kiosk on the chosen pages.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Kioskly ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Kioskly, email sufyantechsolutions@gmail.com with the subject line: Kioskly Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "homeboard",
     name: "HomeBoard TV",
     updated: "November 2026",
