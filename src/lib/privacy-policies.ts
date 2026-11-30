@@ -4696,6 +4696,78 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "calmview",
+    name: "Calmview",
+    updated: "November 2026",
+    description:
+      "What Calmview, the relaxing scenes and nature sounds app for Fire TV and tablets, does and does not collect. It never goes online and collects nothing.",
+    intro:
+      "Calmview plays calm video scenes (a fireplace, a candle, waves, waterfalls, snow, northern lights) with real nature sounds on a TV, tablet or phone, with a clock and a sleep timer. Every scene and sound is inside the app. It has no accounts and collects nothing. This page sets out exactly what the app keeps on the device and why.",
+    sections: [
+      {
+        title: "What Calmview Collects",
+        content: [
+          "Nothing. Calmview has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it.",
+        ],
+      },
+      {
+        title: "What Stays On Your Device",
+        content: [
+          "The app keeps in its own private storage on the device it runs on: your settings (sound, volume, clock, sleep timer length, dimmer, language), your favourite scenes and the last scene you watched.",
+          "None of this leaves the device. It is excluded from the device's cloud backup, and uninstalling the app deletes all of it.",
+        ],
+      },
+      {
+        title: "No Internet Needed",
+        content: [
+          "Every video and sound ships inside the app, so Calmview never connects to the internet and asks for no internet permission. It works the same with Wi-Fi switched off.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "None. Calmview asks for no internet, storage, camera, microphone, contacts, location or phone permissions. It keeps the screen on only while a scene plays.",
+        ],
+      },
+      {
+        title: "Built-in Content",
+        content: [
+          "The scenes are public-domain films, most of them by the US National Park Service and NOAA, and the sounds are public-domain or CC0 recordings. Who made each one is listed in the app under Settings > About > Video and sound credits.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate on Amazon and More apps open the Amazon Appstore, and Privacy policy opens this page (on a TV it shows a QR code for your phone). They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Calmview is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Calmview is a general-audience app and is not directed at children. It collects no data from anyone, so it is safe to leave running in a child's room.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Calmview ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Calmview, email sufyantechsolutions@gmail.com with the subject line: Calmview Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
