@@ -4328,6 +4328,79 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "homeboard",
+    name: "HomeBoard TV",
+    updated: "November 2026",
+    description:
+      "What HomeBoard TV, the clock, calendar, timer, notes and reminders dashboard for Fire TV and tablets, does and does not collect. It has no accounts, sends nothing to the internet and collects nothing.",
+    intro:
+      "HomeBoard TV turns a TV or tablet into a home dashboard: a big clock and date over a wallpaper, a calendar, a timer, a stopwatch, notes and reminders. It has no accounts and collects nothing. This page sets out exactly what the app keeps on the device, and why.",
+    sections: [
+      {
+        title: "What HomeBoard TV Collects",
+        content: [
+          "Nothing. HomeBoard TV has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it, and never sees your events, notes, reminders or photos.",
+        ],
+      },
+      {
+        title: "What Stays On Your Device",
+        content: [
+          "The app keeps in its own private storage on the TV, tablet or phone it runs on: the calendar events, notes and reminders you add (their titles, dates, times, repeats and colours), any photos you send as wallpapers together with small preview copies, and your settings (wallpaper, display mode and night hours, clock style, text size, sounds and language).",
+          "None of this leaves the device. Other apps cannot read it, it is excluded from the device's cloud backup, and uninstalling the app deletes all of it. You can delete any event, note, reminder or photo at any time, or remove everything with Start fresh in Settings.",
+        ],
+      },
+      {
+        title: "The Phone Page",
+        content: [
+          "Optionally, the TV shows a QR code that opens a small page on a phone, to type notes, events and reminders, start the timer or send a photo as the wallpaper. That page is served by the TV itself over your own Wi-Fi network, under a secret address only the QR code knows. Nothing passes through the internet or any server of ours; it works only while HomeBoard TV is open, and nothing is installed on the phone. If the TV is not on Wi-Fi, the app says so and the page stays off.",
+          "A photo sent from the phone is resized on the phone and saved again by the TV, so information a photo may carry, such as a location, is not kept.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet access only, and only for the phone page on your own network described above. HomeBoard TV sends nothing to the internet. It asks for no storage, camera, microphone, contacts, location or phone permissions. Its timer and reminder chimes are made by the app itself; there is no recording.",
+        ],
+      },
+      {
+        title: "Built-in Wallpapers",
+        content: [
+          "The ten landscape photos that come with the app are in the public domain or released under CC0 (from Wikimedia Commons, including the U.S. National Park Service and Forest Service). They are part of the app; nothing is downloaded to show them.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate on Amazon and More apps open the Amazon Appstore, and Privacy policy opens this page (on a TV it shows a QR code for your phone). They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "HomeBoard TV is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "HomeBoard TV is a general-audience home dashboard and is not directed at children. It collects no data from anyone and has no advertising, no chat and no online features.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of HomeBoard TV ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about HomeBoard TV, email sufyantechsolutions@gmail.com with the subject line: HomeBoard TV Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "kitestep",
     name: "Kitestep",
     updated: "November 2026",
