@@ -4768,6 +4768,72 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "pawview",
+    name: "Pawview",
+    updated: "December 2026",
+    description:
+      "What Pawview, the TV app for cats and dogs home alone, does and does not collect. It never goes online and collects nothing.",
+    intro:
+      "Pawview plays live animal shows for pets on a TV, tablet or phone: birds, mice, fish, butterflies and bugs for cats, and calm scenes with soft music for dogs, with a timer so the TV can sleep afterwards. Every animal, scene and sound is made by the app itself. It has no accounts and collects nothing. This page sets out exactly what the app keeps on the device and why.",
+    sections: [
+      {
+        title: "What Pawview Collects",
+        content: [
+          "Nothing. Pawview has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it.",
+        ],
+      },
+      {
+        title: "What Stays On Your Device",
+        content: [
+          "The app keeps in its own private storage on the device it runs on: your settings (sound level, how many animals are on screen, how often a mix changes show, timer length, quiet breaks, clock, paw lock, language), the last show you picked, and a count of finished shows used to ask for a rating at most twice.",
+          "None of this leaves the device. It is excluded from the device's cloud backup, and uninstalling the app deletes all of it.",
+        ],
+      },
+      {
+        title: "No Internet Needed",
+        content: [
+          "Every show is drawn by the app as it plays and every sound is made by the app, so Pawview never connects to the internet and asks for no internet permission. It works the same with Wi-Fi switched off.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "None. Pawview asks for no internet, storage, camera, microphone, contacts, location or phone permissions. It keeps the screen on only while a show plays.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Pawview and More apps open the Amazon Appstore, and the Privacy dialog can open this page in a browser where the device has one. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Pawview is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Pawview is a general-audience app for pet owners and is not directed at children. It collects no data from anyone.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Pawview ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Pawview, email sufyantechsolutions@gmail.com with the subject line: Pawview Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
