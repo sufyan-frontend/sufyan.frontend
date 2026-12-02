@@ -4834,6 +4834,72 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "yuleglow",
+    name: "Yuleglow",
+    updated: "December 2026",
+    description:
+      "What Yuleglow, the Christmas fireplace and New Year countdown app for TV, does and does not collect. It never goes online and collects nothing.",
+    intro:
+      "Yuleglow turns a TV, tablet or phone into a crackling Christmas fireplace, with falling snow, carols and a countdown to Christmas or New Year that ends in a midnight celebration. Every scene, sound and countdown is built into the app. It has no accounts and collects nothing. This page sets out exactly what the app keeps on the device and why.",
+    sections: [
+      {
+        title: "What Yuleglow Collects",
+        content: [
+          "Nothing. Yuleglow has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it.",
+        ],
+      },
+      {
+        title: "What Stays On Your Device",
+        content: [
+          "The app keeps in its own private storage on the device it runs on: your settings (fireplace scene, snow, fire sound, music, countdown mode, countdown position, clock, brightness and sleep timer) and a count of finished countdowns and long sessions used to ask for a rating at most twice.",
+          "None of this leaves the device. It is not included in the device's cloud backup, and uninstalling the app deletes all of it.",
+        ],
+      },
+      {
+        title: "No Internet Needed",
+        content: [
+          "The fireplace videos, the code-drawn hearth, the snow, the fireworks and every sound are inside the app, and the countdown uses the device's own clock and time zone. Yuleglow never connects to the internet and works the same with Wi-Fi switched off.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "None. Yuleglow asks for no internet, storage, camera, microphone, contacts, location or phone permissions. It keeps the screen on while it is open so the fire is never covered by a screensaver.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Yuleglow and More apps open the Amazon Appstore, and the About dialog can open this page in a browser where the device has one. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Yuleglow is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no ads, no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Yuleglow is a general-audience app for the whole family and is not directed at children. It collects no data from anyone.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Yuleglow ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Yuleglow, email sufyantechsolutions@gmail.com with the subject line: Yuleglow Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
