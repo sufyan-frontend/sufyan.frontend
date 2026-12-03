@@ -4900,6 +4900,79 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "dialglow",
+    name: "Dialglow",
+    updated: "December 2026",
+    description:
+      "What Dialglow, the world radio app for TV, does and does not collect. It has no accounts and collects no personal data.",
+    intro:
+      "Dialglow plays live internet radio stations on a TV, tablet or phone. It has no accounts, no sign-in, no ads and no tracking. To find and play stations it has to go online, so this page sets out exactly which servers it talks to, what they receive, and what the app keeps on the device.",
+    sections: [
+      {
+        title: "What Dialglow Collects",
+        content: [
+          "Nothing about you. Dialglow has no accounts, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it.",
+        ],
+      },
+      {
+        title: "The Station Directory",
+        content: [
+          "The list of stations comes from radio-browser.info, a free, public, community-run directory of internet radio. When you open a list or search, the app asks that directory for stations (for example the most popular stations in a country, a genre, or the name you typed). When you play a station, the app tells the directory which station was played, which is how the directory counts a station's popularity.",
+          "Like any website, the directory's servers see the device's IP address and the app's name (Dialglow/1.0) with each request. No name, account, device ID or location is sent. The directory's own policies apply to what its servers log.",
+        ],
+      },
+      {
+        title: "The Radio Stations",
+        content: [
+          "Each station streams from its own server, which Dialglow does not own or run. While you listen, that station's server (and the server hosting its logo) sees the device's IP address, as with any radio player or website. Their own privacy policies apply. Dialglow does not send them anything else.",
+        ],
+      },
+      {
+        title: "What Stays On Your Device",
+        content: [
+          "The app keeps in its own private storage on the device: your favourite stations, the stations you played recently, your settings (autoplay, clock, station logos, how soon the controls hide, the last sleep timer) and a count of app launches. Station logos are cached on the device so they load faster.",
+          "None of this leaves the device. It is not included in the device's cloud backup, and uninstalling the app deletes all of it. Settings > Clear recently played removes the recent list at any time.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet and network state only: to load the station list and play the radio, and to tell you plainly when the device is offline. Dialglow asks for no storage, camera, microphone, contacts, location or phone permissions. It keeps the screen on only while the radio is playing.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Dialglow and More apps open the Amazon Appstore, and Privacy policy opens this page in a browser where the device has one. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Dialglow is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no ads, no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Dialglow is a general-audience app and is not directed at children. It collects no personal data from anyone. Radio stations are run by third parties and may broadcast news or talk for adults.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Dialglow ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Dialglow, email sufyantechsolutions@gmail.com with the subject line: Dialglow Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
