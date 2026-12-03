@@ -4973,6 +4973,85 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "reelnook",
+    name: "Reelnook",
+    updated: "December 2026",
+    description:
+      "What Reelnook, the network media player for TV, does and does not collect. It has no accounts, works only on your home network and collects no personal data.",
+    intro:
+      "Reelnook plays films, music and photos from shared folders on your own computers and NAS boxes (SMB) and from media servers on your home network (DLNA, such as Plex, Jellyfin, Emby or Windows Media). It has no accounts, no ads and no tracking, and it does not use the internet for any of its work. This page sets out exactly what it talks to and what it keeps on the device.",
+    sections: [
+      {
+        title: "What Reelnook Collects",
+        content: [
+          "Nothing about you. Reelnook has no accounts, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it, and no file, title or picture of yours is ever sent anywhere.",
+        ],
+      },
+      {
+        title: "Your Home Network",
+        content: [
+          "To find what it can play, Reelnook looks on the local network the device is connected to: it asks media servers to answer a standard DLNA/UPnP discovery call, and it checks which addresses in the home network have file sharing switched on (and asks those computers their network name). It does this when it starts and when you choose Search again. These calls stay inside your home network.",
+          "When you open a computer or media server, Reelnook connects to it directly to list folders and to play or show the files you choose. Files are read as they play; nothing is copied to the device except small preview pictures (see below).",
+        ],
+      },
+      {
+        title: "User Names and Passwords",
+        content: [
+          "If a shared folder needs a login, you type the computer's user name and password into Reelnook (or on your phone, see below). They are kept only in the app's private storage on this device and are only ever sent to that computer, as part of its normal sign-in. They are never sent to the developer or anywhere else. Removing the computer in Reelnook, or uninstalling the app, deletes them.",
+        ],
+      },
+      {
+        title: "Adding A Computer From Your Phone",
+        content: [
+          "While the Type on my phone screen is open, Reelnook runs a small web page on the TV itself, reachable only from your home network at an address with a one-time code shown in the QR code. What you type there goes straight from your phone to the TV over your own Wi-Fi. The page stops when you leave that screen.",
+        ],
+      },
+      {
+        title: "What Stays On Your Device",
+        content: [
+          "The app keeps in its own private storage on the device: the computers you added (address, shared folder, user name, password, the name you gave it), the media servers it has seen, where you stopped each film (for Continue watching), which films you finished, your settings, and a count of app launches. To make folders quicker to browse, it also keeps small preview pictures (posters, covers and a still frame from films) in its cache.",
+          "None of this leaves the device. It is not included in the device's cloud backup, and uninstalling the app deletes all of it.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet, network state, Wi-Fi state and Wi-Fi multicast: to reach the computers and media servers on your home network and to find media servers with the standard DLNA discovery call. Reelnook asks for no storage, camera, microphone, contacts, location or phone permissions. It keeps the screen on only while a film plays or a slideshow runs.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Reelnook and More apps open the Amazon Appstore, and Privacy policy opens this page in a browser where the device has one. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Reelnook is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no ads, no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Reelnook is a general-audience app and is not directed at children. It collects no personal data from anyone. It plays only the files on your own computers and servers.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Reelnook ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Reelnook, email sufyantechsolutions@gmail.com with the subject line: Reelnook Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
