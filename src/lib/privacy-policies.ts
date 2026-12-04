@@ -5052,6 +5052,79 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "muselight",
+    name: "Muselight",
+    updated: "December 2026",
+    description:
+      "What Muselight, the art frame app for TV, does and does not collect. It has no accounts, no ads and no tracking, and collects no personal data.",
+    intro:
+      "Muselight shows famous public-domain paintings and prints on your TV, framed like a gallery. About fifty of them are stored inside the app; the rest come from the open-access image libraries of The Metropolitan Museum of Art and The Cleveland Museum of Art. It has no accounts, no ads and no tracking. This page sets out exactly what it connects to and what it keeps on the device.",
+    sections: [
+      {
+        title: "What Muselight Collects",
+        content: [
+          "Nothing about you. Muselight has no accounts, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it.",
+        ],
+      },
+      {
+        title: "Internet Use",
+        content: [
+          "To show an artwork that is not stored in the app, Muselight downloads that picture straight from the museum's public image server (images.metmuseum.org or openaccess-cdn.clevelandart.org). As with any web request, those servers see the device's internet address and that a picture was requested; Muselight sends nothing else, no account and no identifier. The list of artworks itself is built into the app, so it does not search or browse the museums' sites.",
+          "Without internet, Muselight shows the artworks stored in the app and any pictures it has already downloaded.",
+        ],
+      },
+      {
+        title: "What Stays On Your Device",
+        content: [
+          "The app keeps in its own private storage on the device: your favourite artworks, the collection and artwork on screen when you left, your settings (frame style, timings, brightness, night hours) and a count of app launches. Downloaded pictures are kept in the app's cache (up to about 400 MB) so they show again quickly and without internet; the system may clear this cache at any time.",
+          "None of this leaves the device. It is not included in the device's cloud backup, and uninstalling the app deletes all of it.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet and network state: to download artworks and to know when there is no connection (it then switches to the artworks stored in the app). Muselight asks for no storage, camera, microphone, contacts, location or phone permissions. It keeps the screen on while it shows art, because it is made to be left on like a picture frame.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Muselight and More apps open the Amazon Appstore, and Privacy policy opens this page in a browser where the device has one. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Artworks",
+        content: [
+          "The artworks are public domain and are shared by the museums under Creative Commons Zero (CC0). Muselight is an independent app and is not connected with, or endorsed by, either museum.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Muselight is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no ads, no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Muselight is a general-audience app and is not directed at children. It collects no personal data from anyone.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Muselight ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Muselight, email sufyantechsolutions@gmail.com with the subject line: Muselight Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
