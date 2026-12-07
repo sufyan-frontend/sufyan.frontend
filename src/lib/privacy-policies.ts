@@ -5125,6 +5125,91 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "noorvia",
+    name: "Noorvia",
+    updated: "December 2026",
+    description:
+      "What Noorvia, the Quran, Hadith and prayer times app, does and does not collect. Accounts and progress stay on your device; there is no server, no ads and no tracking.",
+    intro:
+      "Noorvia brings the Holy Quran with Urdu and English translations, over 36,000 hadith, prayer times, Qibla, a Hijri calendar, duas, the 99 Names and daily habits to phones, tablets and Fire TV. All of this text is stored inside the app and works without internet. It has no server, no ads and no tracking. This page sets out exactly what it keeps and what it connects to.",
+    sections: [
+      {
+        title: "What Noorvia Collects",
+        content: [
+          "Nothing about you reaches the developer. Noorvia has no server, no analytics, no advertising, no crash reporting and no tracking of any kind.",
+        ],
+      },
+      {
+        title: "Accounts On Your Device",
+        content: [
+          "You can use Noorvia as a guest or create an account. An account is made and kept only on the device you create it on: your name, your email address and your password. The password is never stored as text; the app keeps only a salted hash of it (PBKDF2). Nothing is sent anywhere, no email is ever sent to you, and an account cannot be used on another device.",
+          "Each account, and the guest, keeps its own bookmarks, reading progress, habits, tasbeeh counts and settings. You can change your name, email or password, log out, or delete the account and everything it saved from the My account screen at any time.",
+        ],
+      },
+      {
+        title: "Location",
+        content: [
+          "Prayer times and the Qibla need your city. You can pick it from the list of cities inside the app, or tap Detect / Use my location, which asks for the location permission. The location is read once on the device to find the nearest city and is never sent anywhere. Saying no is fine: you can always choose your city by hand.",
+        ],
+      },
+      {
+        title: "Internet Use",
+        content: [
+          "The Quran text, translations, hadith, duas, names and cities are all inside the app. The internet is used only to play or download Quran recitation: the audio files are fetched from the Islamic Network audio server (cdn.islamic.network). As with any web request, that server sees the device's internet address and which audio file was requested; Noorvia sends nothing else, no account and no identifier. Recitations you download are saved in the app's own storage and then play without internet.",
+        ],
+      },
+      {
+        title: "What Stays On Your Device",
+        content: [
+          "Accounts, bookmarks, reading history, habits, tasbeeh counts, settings and downloaded recitations are kept in the app's private storage. None of it leaves the device, it is not included in the device's cloud backup, and uninstalling the app deletes all of it.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet and network state: to play and download recitation. Location (approximate and precise), only when you ask the app to find your location for prayer times. Vibrate: a short buzz for the tasbeeh counter. Noorvia asks for no storage, camera, microphone, contacts or phone permissions.",
+        ],
+      },
+      {
+        title: "Sharing",
+        content: [
+          "Copy and Share on an ayah, hadith or dua copy the text or open your device's own share menu. Nothing is shared unless you choose it, and only with the app you pick.",
+          "Rate Noorvia and More apps open the Amazon Appstore (or amazon.com in your browser) only when you tap them. Amazon's own privacy notice covers what happens there; Noorvia sends nothing with them.",
+        ],
+      },
+      {
+        title: "Content Sources",
+        content: [
+          "Quran text and translations from Tanzil and AlQuran Cloud; hadith from the public-domain fawazahmed0 hadith collection; recitation from Islamic Network; the 99 Names from Aladhan; cities from GeoNames (CC BY 4.0). Noorvia is an independent app and is not connected with, or endorsed by, any of these projects.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Noorvia is sold through the Amazon Appstore. Amazon handles any purchase; the app never sees payment details. There are no ads, no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Noorvia is a general-audience app and is not directed at children. It collects no personal data from anyone.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Noorvia ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Noorvia, email sufyantechsolutions@gmail.com with the subject line: Noorvia Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
