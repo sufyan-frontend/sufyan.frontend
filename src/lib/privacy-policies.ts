@@ -5210,6 +5210,80 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "salahboard",
+    name: "Salahboard",
+    updated: "December 2026",
+    description:
+      "What Salahboard, the prayer times board for masjids and homes on Fire TV, tablets and phones, does and does not collect. It has no accounts, sends nothing to the internet and collects nothing.",
+    intro:
+      "Salahboard shows prayer times on a TV, tablet or phone: the adhan and iqamah times, Jumu'ah, notices, the Hijri date and Ramadan Sehri and Iftar, for a masjid or a home. It has no accounts and collects nothing. This page sets out exactly what the app keeps on the device, and why.",
+    sections: [
+      {
+        title: "What Salahboard Collects",
+        content: [
+          "Nothing. Salahboard has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it, and never sees your masjid's name, notices, times or recordings.",
+        ],
+      },
+      {
+        title: "What Stays On Your Device",
+        content: [
+          "The app keeps in its own private storage on the TV, tablet or phone it runs on: the city or the coordinates you chose, the calculation method and time adjustments, the masjid name, iqamah and Jumu'ah times, the notices you add, the donation link and message, your display, sound and language settings, and any adhan recording you send from your phone (kept as the file you sent).",
+          "Prayer times are worked out on the device itself from the place you chose; no location is ever looked up or sent anywhere, and the app does not ask for the device's location.",
+          "None of this leaves the device. Other apps cannot read it, it is excluded from the device's cloud backup, and uninstalling the app deletes all of it. You can delete any notice or recording at any time, or clear everything with Start over in Settings.",
+        ],
+      },
+      {
+        title: "The Phone Page",
+        content: [
+          "Optionally, the TV shows a QR code that opens a small setup page on a phone, to type the masjid name and notices, set iqamah times, choose the city or exact location, send an adhan recording, or print a timetable. That page is served by the TV itself over your own Wi-Fi network, under a secret address only the QR code shows. Nothing passes through the internet or any server of ours; it works only while Salahboard is open on the screen, and nothing is installed on the phone. If the TV is not on a network, the app says so and the page stays off.",
+          "Printing a timetable uses the phone's own print or save-as-PDF screen; the app does not see what happens to the printout.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet access only, and only for the phone page on your own network described above. Salahboard sends nothing to the internet. It asks for no location, storage, camera, microphone, contacts or phone permissions.",
+        ],
+      },
+      {
+        title: "Donation Link",
+        content: [
+          "If a masjid adds a donation link, the board shows it as a QR code for people to scan with their own phones. The TV does not open the link and the app does not process any donation; that happens on the masjid's own website, under its own privacy terms.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Salahboard and More apps open the Amazon Appstore. They only open when you choose them. The address of this page is shown in the app as text.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Salahboard is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Salahboard is a general-audience app and is not directed at children. It collects no data from anyone and has no advertising, no chat and no online features.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Salahboard ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Salahboard, email sufyantechsolutions@gmail.com with the subject line: Salahboard Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
