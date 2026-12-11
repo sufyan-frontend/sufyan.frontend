@@ -4552,6 +4552,92 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "recview",
+    name: "Recview",
+    updated: "December 2026",
+    description:
+      "What Recview, the NVR and DVR camera viewer for Fire TV and tablets, does and does not collect. It has no accounts and no cloud: video goes straight from your own recorder to your TV.",
+    intro:
+      "Recview shows the cameras of your own NVR or DVR recorder (Hikvision, Dahua, Uniview, Reolink and other RTSP recorders) on a Fire TV, tablet or phone, live and recorded. It talks to the recorder directly on your own network. It has no accounts, no cloud service and collects nothing. This page sets out exactly what the app keeps on the device, what it connects to, and why.",
+    sections: [
+      {
+        title: "What Recview Collects",
+        content: [
+          "Nothing. Recview has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it and never sees your recorder, your cameras or their video.",
+        ],
+      },
+      {
+        title: "What Stays On Your Device",
+        content: [
+          "The app keeps, in its own private storage on the device: the recorders you add (the name you gave it, brand, network address, port and number of cameras), the names you gave the cameras and which ones show on the wall, and your settings (cameras on screen, tour, clock, night dimming, language and similar).",
+          "Recorder user names and passwords are encrypted with a key held in the Android Keystore, which never leaves the device. Logins are never written to logs or shown on screen, and the app's data is excluded from device backups. Deleting a recorder deletes its login.",
+          "No video, snapshots or recordings are saved by the app: live video and recordings are played straight from your recorder and are never copied to the device. Uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "What Recview Connects To",
+        content: [
+          "Only the recorders you add, on your own network, over RTSP (the standard video protocol these recorders use). When you press Find cameras, the app asks the recorder which channels have a camera, using the login you typed. Recordings are asked from the recorder for the day and time you choose.",
+          "Recview does not use any cloud service, relay or server of ours or anyone else's, and does not connect to the recorder maker's cloud.",
+        ],
+      },
+      {
+        title: "The Phone Page",
+        content: [
+          "Optionally, the TV can show a QR code that opens a small page on a phone, so you can type the recorder's address and password, name cameras and use the phone as a remote. That page is served by the TV itself over your own Wi-Fi network, under a secret address only the QR code knows. It does not go through the internet or any server of ours, it works only while Recview is open, and the password typed there goes only to your TV, where it is encrypted as described above. The page never shows a saved password.",
+        ],
+      },
+      {
+        title: "Demo Cameras",
+        content: [
+          "The demo recorder plays short sample clips that are built into the app (public-domain and Creative Commons videos, credited in the app's Help). They are not anyone's real security cameras and need no network.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet and network state only: to reach your recorder and to serve the phone page on your own network, and to reconnect when the network comes back. Recview asks for no storage, camera, microphone, contacts, location or phone permissions.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate, More apps and Privacy in Settings open the Amazon Appstore or this page in the device's browser. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Not An Official App",
+        content: [
+          "Recview is an independent app. It is not made, approved or supported by Hikvision, Dahua, Uniview, Reolink or any other recorder maker; their names are used only to say which recorders it works with.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Recview is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Recview is made for adults who own a camera recorder. It is not directed at children, and it collects no data from anyone, children included. It has no advertising, no chat and no social features.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Recview ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Recview, email sufyantechsolutions@gmail.com with the subject line: Recview Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "kitestep",
     name: "Kitestep",
     updated: "November 2026",
