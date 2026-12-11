@@ -5378,6 +5378,94 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "guestwall",
+    name: "Guestwall",
+    updated: "December 2026",
+    description:
+      "What Guestwall, the party photo wall for Fire TV, tablets and phones, does and does not collect. Guests' photos go straight from their phones to your TV over your own Wi-Fi. Nothing is uploaded to the internet, and there is no account.",
+    intro:
+      "Guestwall turns the TV at your party into a live photo wall. Guests scan a code on the screen and send photos from their phone's web browser; each photo appears on the wall a moment later. Everything happens between the guests' phones and your TV on the same Wi-Fi. Guestwall has no accounts, no cloud service and sends nothing to the developer. This page sets out exactly what the app uses, what it keeps on the TV, and what it connects to.",
+    sections: [
+      {
+        title: "What Guestwall Collects",
+        content: [
+          "Nothing reaches the developer. Guestwall has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives or sees any photo, name or message.",
+        ],
+      },
+      {
+        title: "What Guests Send",
+        content: [
+          "A guest who scans the code opens a page served by the TV itself, on your own network. On that page the guest can type a name (shown under their photos), a few words (optional) and choose photos. The name and the words are kept short (30 and 80 characters). The guest's browser remembers the name on the guest's own phone for the next photo.",
+          "Photos are made smaller on the guest's phone before they are sent, and the TV saves each one again as a new picture. Hidden details inside the original photo file, such as the place it was taken or the camera model, are not kept.",
+          "The TV sees the guest's phone's address on the local network only while a photo is being sent; it does not store it.",
+        ],
+      },
+      {
+        title: "What Stays On The TV",
+        content: [
+          "In the app's own private storage on the TV or tablet: the photos guests sent with their small previews, each photo's name, words and time, and your settings (party name, look, layout, language and similar). The app's data is excluded from device backups.",
+          "You can hide or delete any photo at any time. End the party deletes every photo and gives the guests a new code. Uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Who Can See The Photos",
+        content: [
+          "Photos are shown on your TV, to the people in the room. The guests' page only sends photos; it does not show other guests' photos.",
+          "The host's page, opened by scanning a second code on the Photos screen, lets you approve, hide, delete and download the photos from your own phone. It is reached through an address with a long private code that only you see; anyone without it gets nothing. If you think someone else has it, End the party makes new codes.",
+          "With Approve first on, a guest's photo appears on the wall only after you show it.",
+        ],
+      },
+      {
+        title: "What Guestwall Connects To",
+        content: [
+          "Only devices on your own local network: the TV runs a small web page for the guests and the host, and their phones connect to it over the same Wi-Fi. Guestwall does not use any cloud service, relay or server of ours or anyone else's, and photos never travel over the internet.",
+        ],
+      },
+      {
+        title: "Sample Party",
+        content: [
+          "The sample party's photos are public-domain (CC0) photos that come inside the app. The sample names and words are made up. Nothing is downloaded.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet and network state: to show the guests' and host's pages on your own Wi-Fi and to know the TV's address there. Guestwall asks for no camera, microphone, storage, contacts, location or phone permissions.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate, More apps and Privacy in Settings open the Amazon Appstore or this page in the device's browser. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Guestwall is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions. Guests pay nothing and install nothing.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Guestwall is made for party hosts and is not directed at children. It collects no data for the developer from anyone, children included. Photos sent at a party stay on the host's TV, and the host can hide or delete any of them.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Guestwall ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Guestwall, email sufyantechsolutions@gmail.com with the subject line: Guestwall Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "noorvia",
     name: "Noorvia",
     updated: "December 2026",
