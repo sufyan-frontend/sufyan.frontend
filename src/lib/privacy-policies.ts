@@ -5284,6 +5284,100 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "hushcam",
+    name: "Hushcam",
+    updated: "December 2026",
+    description:
+      "What Hushcam, the baby monitor for Fire TV, tablets and phones, does and does not collect. Picture and sound go straight from your camera device to your own screens on your home Wi-Fi. Nothing is uploaded, recorded or stored, and there is no account.",
+    intro:
+      "Hushcam turns a spare phone or tablet into a baby camera and shows the nursery on your Fire TV, tablet or phone, with a crying alert and lullabies you can play in the baby's room. Everything happens between your own devices on your own Wi-Fi. Hushcam has no accounts, no cloud service and collects nothing. This page sets out exactly what the app uses, what it keeps on the device, and what it connects to.",
+    sections: [
+      {
+        title: "What Hushcam Collects",
+        content: [
+          "Nothing. Hushcam has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it and never sees or hears your home.",
+        ],
+      },
+      {
+        title: "Camera And Microphone",
+        content: [
+          "Only on the phone or tablet you set up as the camera (Be the camera), and only after you allow it. While the camera is on, the picture and the sound of the room are sent live to the screens you connect, on your own Wi-Fi, and nowhere else.",
+          "Nothing is recorded: no video, photos or sound are saved on the camera device, on your screens or anywhere else. Crying is detected on the camera device from the loudness of the sound, as it happens; the sound itself is not kept or analysed for anything else.",
+          "When you stop the camera or leave Hushcam, the camera and microphone are switched off. The TV and devices used only for watching never use a camera or microphone.",
+        ],
+      },
+      {
+        title: "Who Can Watch",
+        content: [
+          "Each camera device makes its own 6-digit code. A screen can see and hear the camera only with that code, and the camera device refuses for a minute after several wrong codes. You can make a new code at any time in Settings, which shuts out every screen that used the old one.",
+          "Any phone on the same Wi-Fi can also watch in its web browser by scanning the QR code on the camera device. That page is served by the camera device itself, on your own network, under an address that contains the code. It does not go through the internet or any server of ours.",
+        ],
+      },
+      {
+        title: "What Stays On Your Device",
+        content: [
+          "The app keeps, in its own private storage on the device: the cameras you add (the name you gave each, its network address, port and code), the camera device's own name and code, and your settings (alert sensitivity, beep, volume, lullaby time, language and similar). The app's data is excluded from device backups.",
+          "Uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "What Hushcam Connects To",
+        content: [
+          "Only your own devices on your own local network. To find cameras, a screen announces and looks for Hushcam on the local network and may ask nearby addresses on the same Wi-Fi whether they are a Hushcam camera. These messages stay inside your home network.",
+          "Hushcam does not use any cloud service, relay or server of ours or anyone else's, and it does not work over the internet.",
+        ],
+      },
+      {
+        title: "Lullabies And The Demo Nursery",
+        content: [
+          "The lullabies and calming sounds are made by the app itself on the camera device; nothing is downloaded. The demo nursery is a drawing made by the app, not a real camera or a real child, and needs no network.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Camera and microphone: only on the device used as the camera, as described above. Internet, network state and Wi-Fi multicast: to connect your devices to each other on your own Wi-Fi and to find cameras there. Hushcam asks for no storage, contacts, location or phone permissions.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate, More apps and Privacy in Settings open the Amazon Appstore or this page in the device's browser. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Not A Medical Device",
+        content: [
+          "Hushcam is a convenience for parents. It is not a medical device, it does not monitor breathing or health, and it does not replace watching your child.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Hushcam is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Hushcam is made for parents and is not directed at children. It collects no data from anyone, children included, and the picture and sound of the nursery stay on your own devices. It has no advertising, no chat and no social features.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Hushcam ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Hushcam, email sufyantechsolutions@gmail.com with the subject line: Hushcam Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "noorvia",
     name: "Noorvia",
     updated: "December 2026",
