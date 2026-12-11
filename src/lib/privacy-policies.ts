@@ -5466,6 +5466,90 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "screenwise",
+    name: "Screenwise",
+    updated: "December 2026",
+    description:
+      "What Screenwise, the kids' TV time limit for Fire TV, tablets and phones, does and does not collect. The limits and the minutes stay on the TV. There is no account, no cloud and no tracking.",
+    intro:
+      "Screenwise gives children a daily amount of TV time. It counts the minutes, warns before the end and pauses what is playing when the time is up. A parent unlocks the parent's screen with a code of four arrow presses, and can also give time or lock the TV from a phone on the same Wi-Fi. Screenwise has no accounts, no cloud service and sends nothing to the developer. This page sets out exactly what the app uses, what it keeps on the TV, and what it connects to.",
+    sections: [
+      {
+        title: "What Screenwise Collects",
+        content: [
+          "Nothing reaches the developer. Screenwise has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind.",
+        ],
+      },
+      {
+        title: "What It Watches On The TV",
+        content: [
+          "To count TV time, Screenwise checks once a second whether something is playing with sound, or, if you choose so, whether the screen is on. It does not see or record which app, show, video or game is playing, and it keeps no list of what was watched. It only adds up minutes.",
+          "When the time is up, Screenwise sends the TV the same Pause signal a remote's pause button sends.",
+        ],
+      },
+      {
+        title: "What Stays On The TV",
+        content: [
+          "In the app's own private storage on the TV or tablet: your settings (daily minutes, school days, TV hours, warnings, language), the parent code, the minutes watched on each of the last 30 days, and a short list of notes for the parent (for example that Screenwise was stopped for a while or that the TV's clock was changed). The app's data is excluded from device backups.",
+          "Uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "The Parent Code",
+        content: [
+          "The parent code is four arrow presses chosen by the parent. It is kept only on the TV and never leaves it. After three wrong tries Screenwise waits 30 seconds before the next try.",
+        ],
+      },
+      {
+        title: "Control From Your Phone",
+        content: [
+          "Phone control shows a QR code. It opens a page served by the TV itself on your own network, through an address with a long private code. On that page you can see today's time and the week, give more time, and lock or unlock the TV. Anyone without the address gets nothing, and New phone link in Settings makes a new address and stops the old one.",
+          "The page works only on the same Wi-Fi as the TV. Screenwise does not use any cloud service, relay or server of ours or anyone else's, and nothing travels over the internet.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet and network state: to show the phone page on your own Wi-Fi and to know the TV's address there.",
+          "Foreground service: to keep counting TV time while other apps are playing; Android shows a 'TV time' notification while it runs. Notifications (Android 13 and newer): so that notification can show.",
+          "Run at startup: so counting goes on after the TV restarts.",
+          "Display over other apps (optional, only if you allow it): so the 'TV time is over' screen can come up by itself on newer Fire TVs and Android devices.",
+          "Screenwise asks for no camera, microphone, storage, contacts, location or phone permissions.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate, More apps and Privacy in Settings open the Amazon Appstore or this page in the device's browser. They only open when you choose them, and they are on the parent's screen only.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Screenwise is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Screenwise is made for parents and is used with children in the room: children see how much TV time is left and the 'TV time is over' screen. It collects no data from anyone, children included, and nothing leaves the TV. It shows no ads and has no chat and no links that a child can open.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Screenwise ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Screenwise, email sufyantechsolutions@gmail.com with the subject line: Screenwise Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "noorvia",
     name: "Noorvia",
     updated: "December 2026",
