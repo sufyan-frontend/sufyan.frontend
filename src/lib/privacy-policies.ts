@@ -4480,6 +4480,78 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "hymnlight",
+    name: "Hymnlight",
+    updated: "December 2026",
+    description:
+      "What Hymnlight, the worship lyrics and hymn projection app for Fire TV and tablets, does and does not collect. It has no accounts, sends nothing to the internet and collects nothing.",
+    intro:
+      "Hymnlight shows the words of hymns and worship songs on a TV or tablet, big and clear, so a church, fellowship or home group can sing together. It comes with public-domain hymns, and you can add your own songs from a phone. It has no accounts and collects nothing. This page sets out exactly what the app keeps on the device, and why.",
+    sections: [
+      {
+        title: "What Hymnlight Collects",
+        content: [
+          "Nothing. Hymnlight has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it.",
+        ],
+      },
+      {
+        title: "What Stays On Your Device",
+        content: [
+          "The app keeps a few things in its own private storage on the TV, tablet or phone it runs on: the songs you add (their titles, writers and words), the order of your song set, the church or group name, service time and notices for the welcome screen, a song licence number if you type one, and your settings (background, text size, language and similar).",
+          "None of this leaves the device. Other apps cannot read it, it is excluded from the device's cloud backup, and uninstalling the app deletes all of it. You can change or delete any song you added, and clear the set or the notices, at any time.",
+        ],
+      },
+      {
+        title: "The Phone Page",
+        content: [
+          "Optionally, the TV can show a QR code that opens a small page on a phone, so you can type or paste song words, build the set, write the welcome notices and change slides during the service. That page is served by the TV itself over your own Wi-Fi network, under a secret address only the QR code knows. It does not go through the internet or any server of ours, it works only while Hymnlight is open, and nothing typed on it is sent anywhere except to your TV.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet access only, and only for the phone page on your own network described above. Hymnlight sends nothing to the internet. It asks for no storage, camera, microphone, contacts, location or phone permissions, and it records nothing.",
+        ],
+      },
+      {
+        title: "Song Words And Licences",
+        content: [
+          "The hymns built into the app were all published before 1929 and are in the public domain. Songs you add are your own responsibility: many modern worship songs need a church copyright licence (such as CCLI) to be shown on a screen. Hymnlight does not check, report or send any song usage anywhere.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate, More apps and Privacy in Settings open the Amazon Appstore or this page in the device's browser. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Hymnlight is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Hymnlight is made for churches and groups to use, set up by an adult. It is not directed at children, but it collects no data from anyone, children included, and has no advertising, no chat, no social features and no online features.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Hymnlight ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Hymnlight, email sufyantechsolutions@gmail.com with the subject line: Hymnlight Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "kitestep",
     name: "Kitestep",
     updated: "November 2026",
