@@ -5782,6 +5782,92 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "merrycall",
+    name: "Merrycall",
+    updated: "December 2026",
+    description:
+      "What Merrycall, the Christmas, winter and New Year picture bingo for Fire TV, tablets and phones, does and does not collect. Players' phone cards come from the TV over your own Wi-Fi. Nothing is uploaded to the internet, and there is no account.",
+    intro:
+      "Merrycall is picture bingo for the whole family. The TV calls pictures one at a time, and players play on a card on their phone, which they get by scanning a code on the screen, or on a printed card. Everything happens between the players' phones and your TV on the same Wi-Fi. Merrycall has no accounts, no cloud service and sends nothing to the developer. This page sets out exactly what the app uses, what it keeps on the TV, and what it connects to.",
+    sections: [
+      {
+        title: "What Merrycall Collects",
+        content: [
+          "Nothing reaches the developer. Merrycall has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives or sees any name, card or game.",
+        ],
+      },
+      {
+        title: "What Players Send",
+        content: [
+          "A player who scans the code opens a page served by the TV itself, on your own network. There the player can type a name (at most 20 characters, and it can be left empty), which the TV shows when that player calls bingo. When the player presses BINGO, the phone sends the card number and the name to the TV so the TV can check the card.",
+          "The player's browser remembers the card number, the name and which squares were marked, on the player's own phone, so the card survives a page reload. Clearing the browser's site data removes it.",
+          "The TV sees the phone's address on the local network only while the phone is asking for something; it does not store it.",
+        ],
+      },
+      {
+        title: "What Stays On The TV",
+        content: [
+          "In the app's own private storage on the TV or tablet: your settings (language, theme, card size, how to win, calling speed, sound), the number that decides which pictures are on each card, the game in progress (the order of the pictures, how many are called, and who called bingo with which card), and the list of phone cards given out with the names typed for them. The app's data is excluded from device backups.",
+          "New cards in Game setup clears the list of phone cards and makes a new code for the players' page. Uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "The Print Page",
+        content: [
+          "The page for printing cards is reached through a second code with a long private part, shown only on your TV. It shows cards and nothing else; anyone without the code gets nothing. Printing happens in your own browser.",
+        ],
+      },
+      {
+        title: "What Merrycall Connects To",
+        content: [
+          "Only devices on your own local network: the TV runs a small web page for the players and the print page, and phones connect to it over the same Wi-Fi. Merrycall does not use any cloud service, relay or server of ours or anyone else's, and nothing travels over the internet. Without Wi-Fi the TV still calls pictures and checks printed cards.",
+        ],
+      },
+      {
+        title: "Pictures And Sounds",
+        content: [
+          "The pictures are Noto Emoji by Google (Apache License 2.0) and the bell sounds were made for Merrycall. All of them come inside the app; nothing is downloaded.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet and network state: to show the players' page and the print page on your own Wi-Fi and to know the TV's address there. Merrycall asks for no camera, microphone, storage, contacts, location or phone permissions.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate, More apps and Privacy in Settings open the Amazon Appstore or this page in the device's browser. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Merrycall is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions. Players pay nothing and install nothing.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Merrycall is a family game run by an adult on the TV, and children often play. It collects no data for the developer from anyone, children included. A name typed on a phone stays on that phone and on your TV, and is used only to show who called bingo. Players can leave the name empty.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Merrycall ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Merrycall, email sufyantechsolutions@gmail.com with the subject line: Merrycall Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
