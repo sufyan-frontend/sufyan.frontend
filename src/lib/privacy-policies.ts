@@ -5948,6 +5948,83 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "sightboard",
+    name: "Sightboard",
+    updated: "December 2026",
+    description:
+      "What Sightboard, the eye chart for Fire TV, Fire tablets and phones, does and does not collect. It collects nothing: no account, no test results kept, no internet use and no tracking.",
+    intro:
+      "Sightboard turns a TV, tablet or phone into an eye chart sized for the screen and the distance you set, for screening and practice. It has no accounts, no server of its own, does not go on the internet and sends nothing to the developer. This page sets out exactly what the app keeps on the device and what it connects to.",
+    sections: [
+      {
+        title: "What Sightboard Collects",
+        content: [
+          "Nothing. Sightboard has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives anything from the app.",
+        ],
+      },
+      {
+        title: "Test Results",
+        content: [
+          "Sightboard does not record or save anyone's results. It shows the chart; the person testing reads the answers and writes down a result themselves if they want one. No name, age or other detail about the person being tested is asked for or kept.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: your settings, namely the screen size or card match, the test distance and units, the chart last shown, the language, and the private part of the phone remote's link. The app's data is excluded from device backups. Uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "The Phone Remote",
+        content: [
+          "While Sightboard is open on the screen, and unless you turn the phone remote off in Settings, the screen serves a small page on your own Wi-Fi, reached through a QR code with a private part shown only on that screen. A phone on the same network can use that page to change the chart and see the letters on the screen. The commands and the chart's letters travel over your local network only. The page stops when Sightboard closes. Anyone without the code gets nothing.",
+        ],
+      },
+      {
+        title: "What Sightboard Connects To",
+        content: [
+          "Only phones on your own local network that open the phone remote. Sightboard itself never connects to the internet and uses no cloud service, relay or server of ours or anyone else's.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet: needed only to serve the phone remote page on your own Wi-Fi. Sightboard asks for no camera, microphone, storage, contacts, location, account or phone permissions.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate, More apps and Privacy in Settings open the Amazon Appstore or this page in the device's browser. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Sightboard is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Sightboard can be used by a parent, teacher, carer or eye care professional to check a child's sight. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Sightboard ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Sightboard, email sufyantechsolutions@gmail.com with the subject line: Sightboard Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
