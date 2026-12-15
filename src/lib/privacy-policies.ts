@@ -5868,6 +5868,86 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "roomcue",
+    name: "Roomcue",
+    updated: "December 2026",
+    description:
+      "What Roomcue, the meeting room display for Fire TV and Fire tablets, does and does not collect. It reads only the calendar links you add, straight from your calendar service. There is no account, no cloud of ours and no tracking.",
+    intro:
+      "Roomcue turns a Fire tablet by a meeting room door, or a TV in a lobby, into a sign that shows when each room is free. It reads each room's calendar through the private link you paste in, directly from Google, Microsoft or whichever calendar service you use. Roomcue has no accounts, no server of its own and sends nothing to the developer. This page sets out exactly what the app reads, what it keeps on the device, and what it connects to.",
+    sections: [
+      {
+        title: "What Roomcue Collects",
+        content: [
+          "Nothing reaches the developer. Roomcue has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives or sees any room, calendar link or meeting.",
+        ],
+      },
+      {
+        title: "The Calendars You Add",
+        content: [
+          "For each room you give a name and, if you want, the room calendar's private iCal (.ics) link. Roomcue downloads that calendar from the address in the link, every few minutes as set in Settings, and reads the meetings of the next two weeks: their times, titles, organiser names and whether they are private. It does not read attendee lists or descriptions, and it never changes your calendar.",
+          "The download goes straight from the device to your calendar service (for example Google or Microsoft). That service sees the request as it sees any calendar app: the device's internet address and a short app name. Roomcue sends nothing else with it.",
+          "Meeting titles can be hidden in Settings, so every meeting shows only as Busy. Meetings marked private in your calendar never show their title.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage on the tablet or TV: the room names and calendar links, the last copy of each calendar (so the screen keeps working when the internet drops), walk-in bookings made with Use now (kept for a day), the lock code if you set one, and your settings. The app's data is excluded from device backups.",
+          "Deleting a room deletes its link and its saved calendar. Uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Setting Up From A Phone",
+        content: [
+          "While the Rooms page, or the page of one room, is open on the screen, the screen serves a small page on your own Wi-Fi, reached through a code with a long private part shown only on that screen. On that page a phone or computer on the same network can add rooms, change them and paste calendar links, which are sent to the screen over your network only. The page stops as soon as you leave those pages. Anyone without the code gets nothing.",
+        ],
+      },
+      {
+        title: "What Roomcue Connects To",
+        content: [
+          "Only the calendar addresses you add, and, during setup, phones and computers on your own local network. Roomcue uses no cloud service, relay or server of ours or anyone else's.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet and network state: to download the calendars you add, to show the setup page on your own Wi-Fi and to know the device's address there. Roomcue asks for no camera, microphone, storage, contacts, location, calendar-account or phone permissions; it never signs in to your calendar account.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate, More apps and Privacy in Settings open the Amazon Appstore or this page in the device's browser. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Roomcue is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Roomcue is a business tool for offices and is not directed at children. It collects no data for the developer from anyone.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Roomcue ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Roomcue, email sufyantechsolutions@gmail.com with the subject line: Roomcue Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
