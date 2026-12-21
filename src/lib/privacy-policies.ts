@@ -6025,6 +6025,73 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "feltclock",
+    name: "Feltclock",
+    updated: "December 2026",
+    description:
+      "What Feltclock, the poker tournament clock for Fire TV, Fire tablets and phones, does and does not collect. It collects nothing: no account, no player names, no internet use and no tracking.",
+    intro:
+      "Feltclock runs a poker tournament on a TV, tablet or phone: it counts down each level, shows the blinds and antes, calls the breaks and works out the prize pool. It has no accounts, does not go on the internet and asks for no Android permissions at all. This page sets out exactly what the app keeps on the device and what it connects to.",
+    sections: [
+      {
+        title: "What Feltclock Collects",
+        content: [
+          "Nothing. Feltclock has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives anything from the app.",
+          "The app does not request the INTERNET permission. It has no technical ability to send anything anywhere, and it works fully offline.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: the tournament on the clock (its name, picked from a fixed list, its levels, chip and money amounts, and the number of players, entries, rebuys and add-ons), where the clock stands, the settings (look, brightness, time of day, chimes) and a count of games played, used only to decide when to ask for a rating.",
+          "Feltclock never asks for or keeps the names of players or anything else about them; it only counts them. The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Money",
+        content: [
+          "Feltclock only does sums: it adds up buy-ins, rebuys, add-ons and any house fee you enter and splits the prize pool into payouts. It never takes, holds, sends or receives money, and it is not a gambling service.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "None. The app declares no Android permissions: not internet, storage, camera, microphone, contacts, location, account or phone. The chimes are made by the app itself and play at the device's media volume.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate, More apps and Privacy in Settings open the Amazon Appstore or this page in the device's browser. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Feltclock is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Feltclock is a tool for adults running a card game and is not directed at children. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Feltclock ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Feltclock, email sufyantechsolutions@gmail.com with the subject line: Feltclock Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
