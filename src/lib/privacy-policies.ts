@@ -6172,6 +6172,87 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "fondframe",
+    name: "Fondframe",
+    updated: "December 2026",
+    description:
+      "What Fondframe, the digital photo frame and slideshow for Fire TV, Fire tablets and phones, does and does not collect. Your photos are shown on the device and never uploaded; the app has no account, no ads and no tracking.",
+    intro:
+      "Fondframe turns a TV, tablet or phone into a photo frame: it shows the photos and videos on the device and on USB drives, and photos you send from your phone over your home Wi-Fi, with today's memories and the date and place of each photo. It has no account and no servers, and it makes no internet connections of its own. This page sets out exactly what the app keeps on the device, what it connects to and why.",
+    sections: [
+      {
+        title: "What Fondframe Collects",
+        content: [
+          "Nothing is sent to the developer. Fondframe has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. Nothing is sold or shared.",
+          "Your photos and videos are shown on the device and never uploaded. Fondframe makes no internet connections of its own.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: an index of your pictures (file and folder names, sizes, dates, the location saved in a photo and the place name worked out from it, where faces are in a picture, and the results of Smart skip), your favourites and hidden pictures, the photos and videos you sent from your phone, your settings (slideshow, look, clock, night hours, album schedule, holiday albums, sounds and volume) and a count of slideshows shown, used only to decide when to ask for a rating.",
+          "Fondframe never changes, moves or deletes the photos and videos on your device or USB drives. The only pictures it can delete are the copies it received from your phone, and only after you confirm. The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Dates, Places And Faces",
+        content: [
+          "Fondframe reads the date and, if the camera saved one, the location stored inside each photo. It turns the location into a place name, such as a city and country, on the device itself, using a list of places built into the app (from GeoNames). Nothing is looked up online, and Fondframe never asks for the device's own location.",
+          "To aim the slow zoom and keep faces inside a crop, Fondframe uses Android's built-in face finder on the device. It only notes where faces are in a picture; it does not recognise who anyone is, and nothing leaves the device.",
+        ],
+      },
+      {
+        title: "Sending Photos From A Phone",
+        content: [
+          "Optional. While the From your phone screen is open, the TV runs a small web page on your home network, shown as a QR code and an address. Photos and videos you send go straight from your phone to the TV over your own Wi-Fi; they do not pass through the internet or any server of ours. The page stops when you leave that screen, nothing is installed on the phone, and everything else in Fondframe works without it.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Photos and videos (storage on older Android versions): to show the photos and videos on the device and on USB drives. Fondframe asks for it only when you open This TV & USB. On Android 14 and later you can allow only selected photos.",
+          "Internet: only for the optional phone page on your home network described above. Fondframe asks for no camera, microphone, contacts, location, account or phone permission. Its calm sounds (fireplace, rain, ocean, brown noise) are made by the app itself, and it never records sound.",
+        ],
+      },
+      {
+        title: "Built-in Pictures",
+        content: [
+          "The sample photos that come with the app are public domain or CC0 pictures; their photographers are credited in Settings > About. They are part of the app; nothing is downloaded to show them.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Fondframe and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Fondframe is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Fondframe is a general-audience photo frame and is not directed at children. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Fondframe ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Fondframe, email sufyantechsolutions@gmail.com with the subject line: Fondframe Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
