@@ -6212,7 +6212,8 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
         title: "Permissions",
         content: [
           "Photos and videos (storage on older Android versions): to show the photos and videos on the device and on USB drives. Fondframe asks for it only when you open This TV & USB. On Android 14 and later you can allow only selected photos.",
-          "Internet: only for the optional phone page on your home network described above. Fondframe asks for no camera, microphone, contacts, location, account or phone permission. Its calm sounds (fireplace, rain, ocean, brown noise) are made by the app itself, and it never records sound.",
+          "Photo locations (Android 10 and later): to read the place saved inside your photos, so it can be shown as a city and country. It is asked together with photo access, it gives only the location stored in your own photos, never the device's own location, and Fondframe works without it (photos then show no place).",
+          "Internet: only for the optional phone page on your home network described above. Fondframe asks for no camera, microphone, contacts, device location, account or phone permission. Its calm sounds (fireplace, rain, ocean, brown noise) are made by the app itself, and it never records sound.",
         ],
       },
       {
@@ -6224,7 +6225,7 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       {
         title: "Links That Leave The App",
         content: [
-          "Rate Fondframe and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them.",
+          "Rate Fondframe and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. Privacy in Settings > About opens this page in the device's browser. They only open when you choose them. No web pages open inside the app.",
         ],
       },
       {
