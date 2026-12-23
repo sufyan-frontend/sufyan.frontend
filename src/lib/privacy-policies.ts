@@ -6254,6 +6254,86 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "tonemist",
+    name: "Tonemist",
+    updated: "December 2026",
+    description:
+      "What Tonemist, the tinnitus masking sound app for Fire TV, Fire tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no internet permission.",
+    intro:
+      "Tonemist plays a soft masking sound shaped around the tone of your own ringing, for day, reading and sleep. It has no account and no servers, and it cannot use the internet. This page sets out exactly what the app keeps on the device and why.",
+    sections: [
+      {
+        title: "What Tonemist Collects",
+        content: [
+          "Nothing. Tonemist has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. Nothing is sold or shared.",
+          "The app does not have Android's internet permission, so it cannot send anything from your device.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: the tone you matched (a frequency in hertz and whether it is a ringing, a hissing or a humming), your settings for the Day, Reading and Sleep presets, your other settings (which ear, fade, dark screen, clock), and a small count of listening sessions that decides when to ask for a rating.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept. You can also delete your tone at any time with My tone > Forget my tone.",
+        ],
+      },
+      {
+        title: "Your Tone Is Not Shared",
+        content: [
+          "The tone you match describes how your ringing sounds to you. It is used only on your device, to shape the masking sound. It is never sent to us or to anyone else.",
+        ],
+      },
+      {
+        title: "Sound And Microphone",
+        content: [
+          "Tonemist only plays sound. It never records and does not ask for the microphone. Its masking sounds are made by the app itself; the rain, ocean, stream, storm, fireplace and night recordings are part of the app, are in the public domain or CC0, and are credited in Settings > About.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Foreground service (media playback): on tablets and phones, so the sound can keep playing while the screen is off, with a notification that has a Stop button. On a TV it is not used: the sound stops when you leave the app.",
+          "Tonemist asks for no internet, microphone, camera, contacts, location, storage, account or phone permission.",
+        ],
+      },
+      {
+        title: "Not A Medical Device",
+        content: [
+          "Tonemist is for comfort. It does not diagnose, treat or cure tinnitus or any illness, and it keeps no medical records. If your ringing is new, sudden, in one ear only, or comes with hearing loss or dizziness, see a doctor.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Tonemist and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them. No web pages open inside the app.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Tonemist is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Tonemist is a general-audience app for adults and is not directed at children. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Tonemist ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Tonemist, email sufyantechsolutions@gmail.com with the subject line: Tonemist Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
