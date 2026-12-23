@@ -6565,6 +6565,79 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "lampside",
+    name: "Lampside",
+    updated: "December 2026",
+    description:
+      "What Lampside, the app that makes a home look lived in for Fire TV, Fire tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no internet connection.",
+    intro:
+      "Lampside lights up a room in the evening with the light of a TV, lamps and shadows, so that a home looks lived in while you are away. It has no account and no servers, and it does not even have Android's internet permission. This page sets out what the app keeps on the device and why.",
+    sections: [
+      {
+        title: "What Lampside Collects",
+        content: [
+          "Nothing. Lampside has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. Nothing is sold or shared.",
+          "The app does not have Android's internet permission, so it cannot send anything anywhere. Nobody but you can see that you are away.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: the times, sounds and people you chose, the nearest city if you picked one, whether Lampside is started and since when, a random number that makes your evenings different from others, a list of the last thirty evenings with the times the light was on, and a small count that decides when to ask for a rating.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Your Place And The Sunset",
+        content: [
+          "Lampside does not ask for your location. It works out the time of sunset from the time zone of the device, or from a city you pick in a list that is built into the app.",
+        ],
+      },
+      {
+        title: "Sound, Camera And Microphone",
+        content: [
+          "The footsteps, voices and the dog are made by the app while it plays. Lampside does not use a camera or a microphone and records nothing.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "None. Lampside asks for no camera, microphone, storage, contacts, location, account, phone or internet permission.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Lampside and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Lampside is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Lampside is a general-audience app and is not directed at children. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Lampside ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Lampside, email sufyantechsolutions@gmail.com with the subject line: Lampside Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
