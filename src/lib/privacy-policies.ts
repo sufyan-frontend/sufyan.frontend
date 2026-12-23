@@ -6425,6 +6425,73 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "clatterboard",
+    name: "Clatterboard",
+    updated: "December 2026",
+    description:
+      "What Clatterboard, the split-flap message board and clock for Fire TV, Fire tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no internet connection.",
+    intro:
+      "Clatterboard turns your screen into a board of turning flaps with the time, your own messages, your plan for the day and more. It has no account and no servers, and it does not even have Android's internet permission. This page sets out what the app keeps on the device and why.",
+    sections: [
+      {
+        title: "What Clatterboard Collects",
+        content: [
+          "Nothing. Clatterboard has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. Nothing is sold or shared.",
+          "The app does not have Android's internet permission, so it cannot send anything anywhere.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: the messages you write, your plan, your countdowns, the cities of your world clock, your settings, which of its own quotes, facts and jokes were already shown, and a small count of visits that decides when to ask for a rating.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Time And Place",
+        content: [
+          "The clock, the plan and the world clock use the device's own clock and time zone. Clatterboard does not ask for your location. The moon is worked out on the device from the date.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "None. Clatterboard asks for no camera, microphone, storage, contacts, location, account, phone or internet permission.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Clatterboard and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Clatterboard is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Clatterboard is a general-audience app and is not directed at children. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Clatterboard ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Clatterboard, email sufyantechsolutions@gmail.com with the subject line: Clatterboard Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
