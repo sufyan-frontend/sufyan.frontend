@@ -6334,6 +6334,97 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "albumlatch",
+    name: "Albumlatch",
+    updated: "December 2026",
+    description:
+      "What Albumlatch, the photo and video gallery with a folder lock for Fire TV, Fire tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no uploads.",
+    intro:
+      "Albumlatch shows the photos, videos and music on your device, on a USB drive or sent from your phone, and puts a PIN on the folders you choose. It has no account and no servers. This page sets out exactly what the app reads, what it keeps on the device and why.",
+    sections: [
+      {
+        title: "What Albumlatch Collects",
+        content: [
+          "Nothing. Albumlatch has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. Nothing is sold or shared.",
+          "Your photos, videos, music and PDFs are never sent to us or to any server on the internet.",
+        ],
+      },
+      {
+        title: "Files On Your Device Or USB Drive",
+        content: [
+          "With your permission, Albumlatch reads the list of photos, videos and music that Android keeps, including those on a USB drive, and shows them. It only reads these files. It never changes, copies, moves or deletes them.",
+          "You can say no and still use the app with its samples and with files you add yourself.",
+        ],
+      },
+      {
+        title: "Files Kept Inside Albumlatch",
+        content: [
+          "Files you send from your phone, and files you add with Choose files, are copied into the app's own private storage, where other apps cannot open them. You can delete them in Albumlatch at any time.",
+          "Uninstalling Albumlatch deletes these copies. Your originals on the phone or tablet are not touched.",
+        ],
+      },
+      {
+        title: "PIN And Folder Locks",
+        content: [
+          "Your PIN and your recovery code are not stored as you typed or saw them, only as a salted hash that cannot be read back. We do not have them and cannot reset them for you.",
+          "A lock works inside Albumlatch. Files that stay on your device or on a USB drive can still be opened by other apps or on a computer. The files are not encrypted.",
+        ],
+      },
+      {
+        title: "What Else Stays On The Device",
+        content: [
+          "In the app's own private storage: the names of locked and hidden folders, your favourites, the turns you gave to photos, the place where you left a video, your settings, and a small count of visits that decides when to ask for a rating.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Sending Files From A Phone",
+        content: [
+          "This is optional. While the screen From your phone is open, Albumlatch shows a small web page on your own Wi-Fi, so a phone's browser can send files straight to your TV or tablet. The files do not go through the internet.",
+          "The address contains a random code that is new every time, and the page stops when you leave that screen. The connection inside your home network is not encrypted, so use it on a Wi-Fi you trust.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Photos, videos and music (on older Android versions: Storage): to show the files on your device and on USB drives.",
+          "Internet: only for the page described above, on your home network. Albumlatch does not connect to any server.",
+          "Albumlatch asks for no camera, microphone, contacts, location, account or phone permission.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Albumlatch and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Albumlatch is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Albumlatch is a general-audience app and is not directed at children. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Albumlatch ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Albumlatch, email sufyantechsolutions@gmail.com with the subject line: Albumlatch Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
