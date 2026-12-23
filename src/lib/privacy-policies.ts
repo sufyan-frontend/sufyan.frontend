@@ -6492,6 +6492,79 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "slowrail",
+    name: "Slowrail",
+    updated: "December 2026",
+    description:
+      "What Slowrail, the endless train window for Fire TV, Fire tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no internet connection.",
+    intro:
+      "Slowrail turns your screen into the window of a train that rolls through landscapes the app draws itself. It has no account and no servers, and it does not even have Android's internet permission. This page sets out what the app keeps on the device and why.",
+    sections: [
+      {
+        title: "What Slowrail Collects",
+        content: [
+          "Nothing. Slowrail has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. Nothing is sold or shared.",
+          "The app does not have Android's internet permission, so it cannot send anything anywhere.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: the route, light, weather, timer, sound and window you chose, how far along the line the train is, a random number that makes your line different from others, and a small count of visits that decides when to ask for a rating.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Time, Place And Weather",
+        content: [
+          "The light outside the window follows the device's own clock. Slowrail does not ask for your location, and the weather in the app is made up by the app: it is not the weather where you are.",
+        ],
+      },
+      {
+        title: "Sound",
+        content: [
+          "The sound of the train is worked out by the app while it plays. Slowrail does not use the microphone and records nothing.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "None. Slowrail asks for no camera, microphone, storage, contacts, location, account, phone or internet permission.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Slowrail and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Slowrail is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Slowrail is a general-audience app and is not directed at children. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Slowrail ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Slowrail, email sufyantechsolutions@gmail.com with the subject line: Slowrail Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
