@@ -6638,6 +6638,80 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "lenslark",
+    name: "Lenslark",
+    updated: "December 2026",
+    description:
+      "What Lenslark, the camera app for Fire tablets and phones, does and does not collect. Photos, videos and everything the camera sees stay on your device; nothing is sent to the developer, and the app has no internet access at all.",
+    intro:
+      "Lenslark is a camera for taking photos and videos, reading QR and barcodes, editing pictures, making collages, counting things and taking a selfie with a hand sign. It has no account and no servers, and it does not use the internet. Everything the camera does happens on your own device. This page sets out exactly what the app keeps, what runs on the device and why.",
+    sections: [
+      {
+        title: "What Lenslark Collects",
+        content: [
+          "Nothing is sent to the developer. Lenslark has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The app has no internet permission, so it cannot send anything anywhere even if it wanted to.",
+          "Your photos and videos, the camera picture, and the things the camera sees are never uploaded. The app only saves the photos and videos you choose to take.",
+        ],
+      },
+      {
+        title: "Your Photos And Videos",
+        content: [
+          "Photos and videos you take are saved to your device's own gallery (the Pictures and Movies folders), the same place your other photos live, so any gallery app can see them. They stay on the device.",
+          "Editing a picture, making a collage, or counting things all happen on the device and make new pictures in the same gallery. Deleting a photo in Lenslark deletes it from the device.",
+        ],
+      },
+      {
+        title: "What Runs On The Device",
+        content: [
+          "Smart focus and the selfie use small built-in AI models that run entirely on the device, with no internet: finding where a face is (it only finds that a face is there and where, never whose face it is, and does no face recognition), finding the main object to frame and keep sharp, drawing the outline of a thing you tap, counting the things in the picture, and reading the two-finger hand sign that takes a selfie by itself.",
+          "These models look at the live camera picture only to do their job in the moment. They keep nothing, learn nothing and send nothing. The hand-sign selfie needs a newer device; on older tablets that one feature is simply off.",
+        ],
+      },
+      {
+        title: "Reading QR Codes And Barcodes",
+        content: [
+          "The scanner reads codes from the camera on the device. If you choose to keep a history of scanned codes, it is stored in the app's own private storage on the device only, and you can turn the history off or clear it in the app. Opening a link from a scanned code opens it in your own browser, which you choose to do.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Camera: to show the picture and take photos and videos. Microphone: only for the sound of videos; it is asked for when you first record a video, and without it videos are silent. Vibrate: for small taps you feel on the buttons. Storage (only on Android 9 and earlier): to save your photos and videos to the gallery. Lenslark asks for no internet, location, contacts, account or phone permission.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Lenslark and More apps open the Amazon Appstore; Privacy opens this page in the device's browser; a link in a scanned code opens in your browser; Share sends a photo or video to another app you pick. These only happen when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Lenslark is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Lenslark is a general camera tool for all ages and is not directed at children under 13. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Lenslark ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Lenslark, email sufyantechsolutions@gmail.com with the subject line: Lenslark Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
