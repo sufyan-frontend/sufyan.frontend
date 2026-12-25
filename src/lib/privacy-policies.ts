@@ -6791,6 +6791,85 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "yesterlane",
+    name: "Yesterlane",
+    updated: "December 2026",
+    description:
+      "What Yesterlane, the app with old photos and conversation questions for Fire TV, Fire tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no internet connection.",
+    intro:
+      "Yesterlane shows real color photos from around 1940 and from the 1970s, each with two questions to talk about. All the photos and questions are inside the app. It has no account and no servers, and it does not even have Android's internet permission. This page sets out what the app keeps on the device and why.",
+    sections: [
+      {
+        title: "What Yesterlane Collects",
+        content: [
+          "Nothing. Yesterlane has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. Nothing is sold or shared.",
+          "The app does not have Android's internet permission, so it cannot send anything anywhere.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: your favorite pictures, the collection, order, word size, sound, clock and brightness you chose, the picture that was shown last and the day it was shown, and a small count of visits that decides when to ask for a rating.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Time And Place",
+        content: [
+          "The clock, the picture of the day and the darker picture at night follow the device's own clock. Yesterlane does not ask for your location.",
+        ],
+      },
+      {
+        title: "Your Own Photos",
+        content: [
+          "Yesterlane shows only the pictures that come with it. It does not look at your photos, videos or files and asks for no access to them.",
+        ],
+      },
+      {
+        title: "Sound",
+        content: [
+          "The background sounds are files inside the app. Yesterlane does not use the microphone. It does not listen to your conversations and records nothing.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "None. Yesterlane asks for no camera, microphone, storage, contacts, location, account, phone or internet permission.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Yesterlane and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Yesterlane is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Yesterlane is a general-audience app and is not directed at children. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Yesterlane ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Yesterlane, email sufyantechsolutions@gmail.com with the subject line: Yesterlane Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
