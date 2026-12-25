@@ -6866,6 +6866,91 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "tellwren",
+    name: "Tellwren",
+    updated: "December 2026",
+    description:
+      "What Tellwren, the talking board for Fire TV, Fire tablets and phones, does and does not collect. No account, no ads, no tracking. What is said stays on the device; a second screen in the same home is optional.",
+    intro:
+      "Tellwren says sentences out loud for somebody who can't speak: a button is chosen, and the TV or tablet says it. The app has no account, and we run no servers for it. What is said can be very personal, so this page sets out exactly what the app keeps, where, and when anything leaves the device.",
+    sections: [
+      {
+        title: "What Tellwren Collects",
+        content: [
+          "Nothing is sent to us. Tellwren has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. Nothing is sold or shared.",
+          "We never see what is said, how often the app is used, or by whom.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: the settings, the sentences you save under My words (at most 60), a list of what was said with the time (at most the last 300 sentences), and a small count that decides when to ask for a rating.",
+          "The list can speak of pain and other personal things, for example \"My knee hurts. Six out of ten.\" It is there so the family can look back or show it at the next visit. Everybody who uses the device can open it in the menu. You can empty it at any time: Menu, What was said, Clear.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Voices",
+        content: [
+          "The ready sentences are recordings inside the app. They need no internet.",
+          "A sentence you spell yourself is read by the text-to-speech voice of your device, if it has one. The app hands the sentence to that voice on the device. The voice belongs to the maker of the device, for example Amazon or Google, and its own privacy terms apply. Without such a voice the sentence is only shown on the screen.",
+          "Tellwren does not use the microphone and records nothing.",
+        ],
+      },
+      {
+        title: "The Second Screen (Optional)",
+        content: [
+          "You can choose to show the sentences on a second TV, tablet or phone with Tellwren in the same home. This is off until you switch it on, and the app does everything without it.",
+          "When it is on, each sentence goes directly from one device to the other over your own Wi-Fi. It does not pass through the internet or through any server. It is encrypted with the six-digit number that the second screen shows, so a device without that number cannot read it.",
+          "The second screen keeps the last messages only while its waiting page is open. To stop, choose Menu, Another screen, Stop sending, or Stop on the waiting page.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet: Android asks for this permission for every kind of network use, also inside your home. Tellwren uses it only for the optional second screen described above.",
+          "Tellwren asks for no camera, microphone, storage, contacts, location, Bluetooth, account or phone permission.",
+        ],
+      },
+      {
+        title: "Not For Emergencies",
+        content: [
+          "Tellwren can only be heard in the room. It cannot call anybody, it is not a medical device, and it does not replace the call button of a hospital or a nursing home. In an emergency, call your local emergency number.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Tellwren and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Tellwren is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Tellwren is made for adults and their families and is not directed at children. It sends us nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Tellwren ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Tellwren, email sufyantechsolutions@gmail.com with the subject line: Tellwren Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "yesterlane",
     name: "Yesterlane",
     updated: "December 2026",
