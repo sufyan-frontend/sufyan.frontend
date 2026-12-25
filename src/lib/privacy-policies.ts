@@ -6792,6 +6792,80 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "glowden",
+    name: "Glowden",
+    updated: "December 2026",
+    description:
+      "What Glowden, the sensory room app for Fire TV, Fire tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no internet connection.",
+    intro:
+      "Glowden turns the screen into a sensory room: slow light and soft color that answer when a button is pressed. Everything is drawn by the app itself on the device. It has no account and no servers, and it does not even have Android's internet permission. This page sets out what the app keeps on the device and why.",
+    sections: [
+      {
+        title: "What Glowden Collects",
+        content: [
+          "Nothing. Glowden has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. Nothing is sold or shared.",
+          "The app does not have Android's internet permission, so it cannot send anything anywhere.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: the room you chose, the color of each room, speed, brightness, number of shapes, sound, volume, timer and clock settings, and a small count of visits that decides when to ask for a rating.",
+          "Which buttons are pressed, how often and when is not recorded. The light answers a press and forgets it a few seconds later.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Sound",
+        content: [
+          "The app makes all its sounds itself. It does not use the microphone and records nothing.",
+        ],
+      },
+      {
+        title: "Big Buttons And Switches",
+        content: [
+          "A switch or big button that is connected to the device as a keyboard works like the OK button. The device handles the connection; Glowden only sees that a key was pressed and has no Bluetooth permission.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "None. Glowden asks for no camera, microphone, storage, contacts, location, Bluetooth, account, phone or internet permission.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Glowden and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them. While the buttons are locked they cannot be opened.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Glowden is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Glowden is a general-audience app for parents, teachers and carers, and is not directed at children. An adult may use it together with a child. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Glowden ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Glowden, email sufyantechsolutions@gmail.com with the subject line: Glowden Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "yesterlane",
     name: "Yesterlane",
     updated: "December 2026",
