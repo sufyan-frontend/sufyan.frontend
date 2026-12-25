@@ -6792,6 +6792,88 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "tidelark",
+    name: "Tidelark",
+    updated: "December 2026",
+    description:
+      "What Tidelark, the tide clock app for Fire TV, Fire tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no internet connection.",
+    intro:
+      "Tidelark turns the screen into a tide clock for a beach that you choose. Every tide is worked out by the app itself on the device. It has no account and no servers, and it does not even have Android's internet permission. This page sets out what the app keeps on the device and why.",
+    sections: [
+      {
+        title: "What Tidelark Collects",
+        content: [
+          "Nothing. Tidelark has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. Nothing is sold or shared.",
+          "The app does not have Android's internet permission, so it cannot send anything anywhere.",
+        ],
+      },
+      {
+        title: "Your Location",
+        content: [
+          "Tidelark does not read the location of your device and has no location permission. You choose a place yourself, by town, ZIP code or state.",
+          "The letters or the ZIP code you type are compared with a list inside the app and are forgotten when you leave that page. Only the places you choose are kept, on the device.",
+          "On the first start the app shows a well-known beach. It picks one that fits the time zone set on the device; nothing about this is stored or sent.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: the places you chose, the look, the sound and volume, feet or meters, the clock and night settings, and a small count of visits that decides when to ask for a rating.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Sound",
+        content: [
+          "The app makes the sounds of the sea itself. It does not use the microphone and records nothing.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "None. Tidelark asks for no location, camera, microphone, storage, contacts, Bluetooth, account, phone or internet permission.",
+        ],
+      },
+      {
+        title: "Where The Tides Come From",
+        content: [
+          "The tides are worked out from public data of NOAA, the National Oceanic and Atmospheric Administration of the United States, which is stored inside the app. NOAA has not made or approved Tidelark, and the app never contacts it.",
+          "The tides are predictions. They are not for navigation and not for decisions about safety.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Tidelark and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Tidelark is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Tidelark is a general-audience app and is not directed at children. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Tidelark ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Tidelark, email sufyantechsolutions@gmail.com with the subject line: Tidelark Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "glowden",
     name: "Glowden",
     updated: "December 2026",
