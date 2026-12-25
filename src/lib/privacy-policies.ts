@@ -6951,6 +6951,87 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "wordember",
+    name: "Wordember",
+    updated: "December 2026",
+    description:
+      "What Wordember, the word practice for Fire TV, Fire tablets and phones, does and does not collect. No account, no ads, no internet, no microphone. What is practiced stays on the device.",
+    intro:
+      "Wordember is practice for adults who know what a thing is but can't find its name: a picture is shown, and the word is said out loud. The app has no account, and we run no servers for it. This page sets out exactly what the app keeps, and where.",
+    sections: [
+      {
+        title: "What Wordember Collects",
+        content: [
+          "Nothing is sent to us. Wordember has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. Nothing is sold or shared.",
+          "The app does not have the permission to use the internet. It cannot send anything to anybody.",
+        ],
+      },
+      {
+        title: "The App Does Not Listen",
+        content: [
+          "Wordember does not use the microphone and records nothing. You say the word out loud, and you decide yourself whether it was right.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: the settings, which words were practiced and how well they went, the number of words for each day (at most the last 400 days), the names and words you add under My words (at most 40), and a small count that decides when to ask for a rating.",
+          "These results can say something about how a person is doing. Everybody who uses the device can open them in the menu, under How it goes. You can delete them at any time: Menu, Settings, Start new. A name under My words is deleted by choosing it and then Delete.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Voices",
+        content: [
+          "The words, hints and sentences are recordings inside the app. They need no internet.",
+          "A name you add yourself is read by the text-to-speech voice of your device, if it has one. The app hands the name to that voice on the device. The voice belongs to the maker of the device, for example Amazon or Google, and its own privacy terms apply. Without such a voice the name is only shown on the screen.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "None. Wordember asks for no internet, microphone, camera, storage, contacts, location, Bluetooth, account or phone permission.",
+        ],
+      },
+      {
+        title: "Practice, Not Treatment",
+        content: [
+          "Wordember is word practice for home. It is not a medical device, not therapy and not a test, and it promises no result. A speech therapist can tell you which exercises are right for you.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Wordember and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Wordember is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Wordember is made for adults and their families and is not directed at children. It sends us nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Wordember ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Wordember, email sufyantechsolutions@gmail.com with the subject line: Wordember Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "yesterlane",
     name: "Yesterlane",
     updated: "December 2026",
