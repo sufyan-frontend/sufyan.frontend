@@ -6956,6 +6956,94 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "spindlewood",
+    name: "Spindlewood",
+    updated: "December 2026",
+    description:
+      "What Spindlewood, the vinyl record player app for Fire TV, Fire tablets and phones, does and does not collect. It collects nothing: no account, no ads and no tracking. Your music is only read, never sent.",
+    intro:
+      "Spindlewood plays music on a record player on your screen: old recordings that are inside the app, songs from the device or a USB drive, and songs from computers and media servers in your own home network. It has no account and no servers of its own. This page sets out what the app reads, what it talks to and what it keeps on the device.",
+    sections: [
+      {
+        title: "What Spindlewood Collects",
+        content: [
+          "Nothing about you. Spindlewood has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it, and nothing is sold or shared.",
+          "What you listen to is not recorded and not sent to anybody.",
+        ],
+      },
+      {
+        title: "Your Own Music",
+        content: [
+          "If you open This device and USB, the app asks for permission to read the music on the device and on USB drives. It reads the titles, the artists, the covers and the songs you play. The files are never copied, changed, deleted or uploaded.",
+          "You can say no. The recordings inside the app and the music in your home network work without that permission.",
+        ],
+      },
+      {
+        title: "Your Home Network",
+        content: [
+          "Only when you open Home network, Spindlewood looks for music there: it asks media servers to answer with a standard DLNA/UPnP discovery call, and it checks which addresses in the home network have file sharing switched on and asks those computers for their network name. These calls stay inside your home network.",
+          "When you open a computer or a media server, the app connects to it directly, lists the folders and plays the songs you choose. If a song from there was the last one you played, the app connects to that computer again when it opens.",
+          "Spindlewood contacts no server on the internet for any of its work.",
+        ],
+      },
+      {
+        title: "User Names And Passwords",
+        content: [
+          "If a shared folder needs a login, you type the user name and the password of that computer. They are kept only in the app's private storage on this device and are only used to sign in to that computer. They are never sent to the developer or to anyone else. Removing the computer in the app, or uninstalling the app, deletes them.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: your settings, your favorites, the last album you played and where you stopped, the computers you added (address, shared folder, user name, password), the media servers it has seen, and a small count of visits that decides when to ask for a rating.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet, network state and Wi-Fi multicast: to reach the computers and media servers in your home network. Music and audio (storage on older devices): to play your own songs, only if you allow it. Spindlewood asks for no location, camera, microphone, contacts, Bluetooth or phone permission.",
+        ],
+      },
+      {
+        title: "Where The Old Recordings Come From",
+        content: [
+          "The recordings inside the app come from the National Jukebox of the Library of Congress and were made between 1904 and 1922. They are stored in the app, and the app never contacts the Library. The Library of Congress has not made or approved Spindlewood. The full list of credits is in the user guide of the app.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Spindlewood and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Spindlewood is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Spindlewood is a general-audience app and is not directed at children. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Spindlewood ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Spindlewood, email sufyantechsolutions@gmail.com with the subject line: Spindlewood Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "starloft",
     name: "Starloft",
     updated: "December 2026",
