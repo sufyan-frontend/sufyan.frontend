@@ -7444,6 +7444,62 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "merrypane",
+    name: "Merrypane",
+    updated: "December 2026",
+    description:
+      "What Merrypane, the holiday window app for TVs, tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no internet permission.",
+    intro:
+      "Merrypane turns a screen into a holiday window: shadows behind a lit curtain, ghosts, Santa, snow and fireworks, chosen by the calendar. Everything is inside the app. It has no account and no servers, and it does not even ask for permission to use the internet. This page sets out what it keeps on the device.",
+    sections: [
+      {
+        title: "What Merrypane Collects",
+        content: [
+          "Nothing about you. Merrypane has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it, and nothing is sold or shared.",
+          "The app has no permission to use the internet, so it cannot send anything. It asks for no other permission either: no location, no camera, no microphone, no contacts and no access to your files.",
+        ],
+      },
+      {
+        title: "The Date And The Country",
+        content: [
+          "To show the scene that fits the day, the app reads the date and the time of the device. At the first start it looks at the country that is set on the device, only to choose the dates of Thanksgiving and of the summer fireworks. You can change that country in the app. Neither leaves the device.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: your settings, the holidays you switched on or off, the birthdays you added (a month and a day, without a name or a year), and a small count of visits that decides when to ask for a rating.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Links Out Of The App",
+        content: [
+          "Rate Merrypane and More apps open the Amazon Appstore on your device, or its web page in a browser. What happens there is covered by Amazon's own privacy notice. Merrypane passes nothing about you along.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Merrypane is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Merrypane collects no information from anyone, including children. Some Halloween scenes show friendly ghosts, a witch and zombies as shadows. They can be switched off in Holidays.",
+        ],
+      },
+      {
+        title: "Changes And Contact",
+        content: [
+          "If a later version of Merrypane changes any of this, this page will be updated before that version is released.",
+          "Questions about privacy in Merrypane can be sent through the contact form on this website.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
