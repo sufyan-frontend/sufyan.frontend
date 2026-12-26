@@ -6956,6 +6956,88 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "starloft",
+    name: "Starloft",
+    updated: "December 2026",
+    description:
+      "What Starloft, the night sky and planetarium app for Fire TV, Fire tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no internet connection.",
+    intro:
+      "Starloft shows the night sky over the town you choose: the stars, the moon, the planets and the constellations. Everything is worked out by the app itself on the device. It has no account and no servers, and it does not even have Android's internet permission. This page sets out what the app keeps on the device and why.",
+    sections: [
+      {
+        title: "What Starloft Collects",
+        content: [
+          "Nothing. Starloft has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. Nothing is sold or shared.",
+          "The app does not have Android's internet permission, so it cannot send anything anywhere.",
+        ],
+      },
+      {
+        title: "Your Location",
+        content: [
+          "Starloft does not read the location of your device and has no location permission. You choose the town yourself, and you can take any town in the world.",
+          "The app reads the clock and the time zone set on the device. With them it works out the sky of this minute, and until you choose a town it shows the sky over the biggest town of that time zone. Nothing about this is sent.",
+          "The letters you type to find a town are compared with a list inside the app and are forgotten when you leave that page.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: the town you chose and the last few before it, the view, the sky, clock, night and sound settings, and a small count of visits that decides when to ask for a rating. A day you choose under Another night is not kept.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "None. Starloft asks for no location, camera, microphone, storage, contacts, Bluetooth, account, phone or internet permission.",
+        ],
+      },
+      {
+        title: "Where The Sky Comes From",
+        content: [
+          "Stars: Yale Bright Star Catalogue. Star names: International Astronomical Union. Lines of the constellations: d3-celestial by Olaf Frohn. Pictures of the moon, the planets and the Milky Way: NASA, ESA and partners. Towns: GeoNames, under the Creative Commons Attribution 4.0 license. All of it is stored inside the app, and the app never contacts any of them. None of them has made or approved Starloft. The full list of credits is in the user guide of the app.",
+          "The sky is worked out and drawn by the app. It is not a camera picture.",
+        ],
+      },
+      {
+        title: "Sounds",
+        content: [
+          "The night sounds are made by the app itself and are off until you turn them on. The app has no microphone permission and never listens.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Starloft and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Starloft is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Starloft is a general-audience app and is not directed at children. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Starloft ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Starloft, email sufyantechsolutions@gmail.com with the subject line: Starloft Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "glowden",
     name: "Glowden",
     updated: "December 2026",
