@@ -6874,6 +6874,88 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "zonelight",
+    name: "Zonelight",
+    updated: "December 2026",
+    description:
+      "What Zonelight, the world map clock app for Fire TV, Fire tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no internet connection.",
+    intro:
+      "Zonelight turns the screen into a map of the world with its day and night, and with the clocks of the cities you choose. Everything is worked out by the app itself on the device. It has no account and no servers, and it does not even have Android's internet permission. This page sets out what the app keeps on the device and why.",
+    sections: [
+      {
+        title: "What Zonelight Collects",
+        content: [
+          "Nothing. Zonelight has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. Nothing is sold or shared.",
+          "The app does not have Android's internet permission, so it cannot send anything anywhere.",
+        ],
+      },
+      {
+        title: "Your Location",
+        content: [
+          "Zonelight does not read the location of your device and has no location permission. You choose the cities yourself.",
+          "The app reads the clock and the time zone set on the device. With them it shows the time of the cities, and on the first start it picks a big city of that time zone. Nothing about this is sent.",
+          "The letters you type to find a city are compared with a list inside the app and are forgotten when you leave that page.",
+        ],
+      },
+      {
+        title: "Names You Give",
+        content: [
+          "You can give a city a name of your own, for example Mom or Office. These names are kept on the device only, and nobody else can see them through us. You can change or remove them at any time.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: the cities you chose and their names, the look, the clock, map and night settings, and a small count of visits that decides when to ask for a rating.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "None. Zonelight asks for no location, camera, microphone, storage, contacts, Bluetooth, account, phone or internet permission.",
+        ],
+      },
+      {
+        title: "Where The Maps And Cities Come From",
+        content: [
+          "Satellite pictures: NASA Earth Observatory. Cities: GeoNames, under the Creative Commons Attribution 4.0 license. Country shapes: Natural Earth. Time zone rules: the IANA time zone database. All of it is stored inside the app, and the app never contacts any of them. None of them has made or approved Zonelight.",
+          "The maps are finished pictures with the light of the sun worked out on top. They are not a live view from space.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Zonelight and More apps open the Amazon Appstore, or the same page on amazon.com in a web browser on a device without the Appstore. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Zonelight is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Zonelight is a general-audience app and is not directed at children. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Zonelight ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Zonelight, email sufyantechsolutions@gmail.com with the subject line: Zonelight Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "glowden",
     name: "Glowden",
     updated: "December 2026",
