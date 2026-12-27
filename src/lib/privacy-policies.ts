@@ -7557,6 +7557,62 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "sandloom",
+    name: "Sandloom",
+    updated: "December 2026",
+    description:
+      "What Sandloom, the sand table app for TVs, tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no internet permission.",
+    intro:
+      "Sandloom turns a screen into a table of fine sand. A ball rolls through it and draws patterns, the time, or words you write. Everything is inside the app. It has no account and no servers, and it does not even ask for permission to use the internet. This page sets out what it keeps on the device.",
+    sections: [
+      {
+        title: "What Sandloom Collects",
+        content: [
+          "Nothing about you. Sandloom has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it, and nothing is sold or shared.",
+          "The app has no permission to use the internet, so it cannot send anything. It asks for no other permission either: no location, no camera, no microphone, no contacts and no access to your files.",
+        ],
+      },
+      {
+        title: "Your Words",
+        content: [
+          "What you write for the sand, such as a name or a greeting, is kept on the device so you can use it again. It never leaves the device. The last 12 texts are kept; an older one makes room for a new one.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: your settings, your favorite patterns, the words you wrote, and a small count of visits that decides when to ask for a rating. For the sand clock and the timer the app reads the time of the device.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Links Out Of The App",
+        content: [
+          "Rate Sandloom and More apps open the Amazon Appstore on your device, or its web page in a browser. What happens there is covered by Amazon's own privacy notice. Sandloom passes nothing about you along.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Sandloom is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Sandloom collects no information from anyone, including children.",
+        ],
+      },
+      {
+        title: "Changes And Contact",
+        content: [
+          "If a later version of Sandloom changes any of this, this page will be updated before that version is released.",
+          "Questions about privacy in Sandloom can be sent through the contact form on this website.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
