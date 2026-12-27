@@ -7613,6 +7613,78 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "dearlight",
+    name: "Dearlight",
+    updated: "December 2026",
+    description:
+      "What Dearlight, the family photo show app for TVs, tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no online service. Your photos stay on your device.",
+    intro:
+      "Dearlight makes a photo show for a family's special days: a birthday, an anniversary, a celebration of life. Your photos, words and music stay on the device that shows them. The app has no account and no servers. This page sets out what it uses, what it keeps on the device, and when it uses your home network.",
+    sections: [
+      {
+        title: "What Dearlight Collects",
+        content: [
+          "Nothing about you. Dearlight has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives your photos, your words or any other data, and nothing is sold or shared.",
+        ],
+      },
+      {
+        title: "Your Photos And Music",
+        content: [
+          "When you want to add photos or a song from the device or from a USB drive, Android asks you whether the app may see them. The app then lists the photos and songs of the device and copies only those you choose into its own private storage. Your originals are never changed, moved or deleted.",
+          "To put photos in order, the app reads the date that the camera wrote into the photo. It does not read or keep the place where a photo was taken, and that information is not copied.",
+          "If you say no, the rest of the app still works, including the samples and photos from a phone.",
+        ],
+      },
+      {
+        title: "Photos From A Phone",
+        content: [
+          "If you open the screen From a phone, the app shows a square code and opens a small web page inside your home network. Someone in the same Wi-Fi who has the code can send photos to that screen with the camera and browser of their phone.",
+          "These photos go directly from the phone to the device that runs Dearlight. They do not travel over the internet and no other company is involved. The page works only while that screen is open, and its address contains a random key that changes.",
+          "Inside your home network the photos are sent without encryption, as is usual between devices at home. Please use a Wi-Fi you trust.",
+        ],
+      },
+      {
+        title: "Network Permissions",
+        content: [
+          "The app asks for network access only for the page described above and to find out the address of the device in your home network. It never contacts a server on the internet.",
+          "The app does not use the camera, the microphone or your contacts, and it does not ask for your location.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: your shows with the copies of your photos, your words, the songs you added, your settings, and a small count that decides when to ask for a rating.",
+          "The app's data is excluded from device backups. Deleting a show deletes its copies. Photos you take out of a show are removed from storage by themselves about a day later. Uninstalling the app deletes everything it kept, so please keep your own photos in a second place.",
+        ],
+      },
+      {
+        title: "Links Out Of The App",
+        content: [
+          "Rate Dearlight and More apps open the Amazon Appstore on your device, or its web page in a browser. What happens there is covered by Amazon's own privacy notice. Dearlight passes nothing about you along.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Dearlight is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Dearlight collects no information from anyone, including children.",
+        ],
+      },
+      {
+        title: "Changes And Contact",
+        content: [
+          "If a later version of Dearlight changes any of this, this page will be updated before that version is released.",
+          "Questions about privacy in Dearlight can be sent through the contact form on this website.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
