@@ -7757,6 +7757,93 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "twigsnap",
+    name: "Twigsnap",
+    updated: "December 2026",
+    description:
+      "What Twigsnap, the motion camera viewer for Fire TV, Fire tablets and phones, does and does not collect. Your cameras are watched on your own device over your home network; no video or picture is sent to the developer.",
+    intro:
+      "Twigsnap shows the security cameras on your home network on your TV, tablet or phone and makes the one where something moves large. The looking is done on your device. There is no account and there are no servers: the video travels from your cameras to your screen over your own Wi-Fi. This page sets out exactly what the app keeps on the device, what it connects to and why.",
+    sections: [
+      {
+        title: "What Twigsnap Collects",
+        content: [
+          "Nothing is sent to the developer. Twigsnap has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind.",
+          "Camera video, saved pictures, camera addresses and passwords never leave your home network through Twigsnap.",
+        ],
+      },
+      {
+        title: "How Movement Is Found",
+        content: [
+          "While the app is open it compares small, gray copies of the camera pictures with each other on the device to see whether something changed. It does not recognise faces, people or number plates, and these small copies are not kept.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "Pictures of movement: for every movement the app saves up to 10 still pictures with the camera's name and the time, for the page What happened. They are kept in the app's own private storage for 3, 7, 14 or 30 days, as you choose in Settings, and then deleted by the app. You can delete one entry or the whole list at any time. Twigsnap does not record video or sound.",
+          "Also in the app's private storage: the cameras you add (their name, brand, IP address, port, channel and stream address), the camera login, the parts of the picture you chose to watch, and your settings.",
+          "Camera passwords are stored encrypted with a key kept in the Android Keystore of the device. The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "What Twigsnap Connects To",
+        content: [
+          "Only the cameras and recorders on your own network: Twigsnap plays their video (RTSP), asks them for still pictures and stream details (HTTP and ONVIF) with the login you typed, and, when you choose Find my cameras, asks the devices on your Wi-Fi whether they are cameras (ONVIF discovery and a check of the video port).",
+          "Twigsnap does not connect to the internet on its own. It does not work with cloud-only cameras (such as Ring, Blink, Nest or Arlo) and never asks for an account with any camera company.",
+        ],
+      },
+      {
+        title: "Setting Up From A Phone",
+        content: [
+          "Optional. While you add a camera, Twigsnap can open a small page on your home network, shown as a QR code, so you can type the camera details on your phone. The page is only reachable on your Wi-Fi, needs a secret code that is new each time, and closes by itself after 10 minutes or when you leave the add screen. What you type goes only to the TV. You can switch this off in Settings; everything also works with the remote alone.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet: to reach your cameras and recorders on your home network. Network state and Wi-Fi state: to know the TV's own address and whether a camera is on the same network. Wi-Fi multicast: to find ONVIF cameras when you choose Find my cameras. Twigsnap asks for no camera, microphone, storage, contacts, location, account or phone permission.",
+        ],
+      },
+      {
+        title: "Contact Support",
+        content: [
+          "If you choose Contact support, Twigsnap prepares an email for you to send yourself (on a TV, by a QR code you scan with your phone). It contains the device model, the Android version, the app version and the camera's brand, port, channel, video type and which check failed. It never contains the camera's address or password, or any picture. Nothing is sent unless you send that email.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Twigsnap and More apps open the Amazon Appstore; Privacy opens this page in the device's browser. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Twigsnap is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Twigsnap is a tool for adults who own security cameras and is not directed at children. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Twigsnap ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Twigsnap, email sufyantechsolutions@gmail.com with the subject line: Twigsnap Privacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
