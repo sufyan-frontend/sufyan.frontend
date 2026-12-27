@@ -7445,6 +7445,63 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "tockwood",
+    name: "Tockwood",
+    updated: "December 2026",
+    description:
+      "What Tockwood, the old clocks app for TVs, tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no internet permission.",
+    intro:
+      "Tockwood turns a screen into an old clock that ticks, swings and chimes: a grandfather clock, a cuckoo clock and eight others. Everything is inside the app. It has no account and no servers, and it does not even ask for permission to use the internet. This page sets out what it keeps on the device.",
+    sections: [
+      {
+        title: "What Tockwood Collects",
+        content: [
+          "Nothing about you. Tockwood has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from it, and nothing is sold or shared.",
+          "The app has no permission to use the internet, so it cannot send anything. It asks for no other permission either: no location, no camera, no microphone, no contacts and no access to your files.",
+        ],
+      },
+      {
+        title: "The Time And The Sound",
+        content: [
+          "To show the time, the light of the day and the moon, the app reads the date, the time and the time zone of the device. They do not leave the device.",
+          "The app only plays sound. It cannot record any: it has no permission for the microphone.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: your settings (the clock, the wall, the melody, the quiet hours and the like), and a small count of visits that decides when to ask for a rating.",
+          "The app's data is excluded from device backups, and uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Links Out Of The App",
+        content: [
+          "Rate Tockwood and More apps open the Amazon Appstore on your device, or its web page in a browser. What happens there is covered by Amazon's own privacy notice. Tockwood passes nothing about you along.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Tockwood is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Tockwood collects no information from anyone, including children.",
+        ],
+      },
+      {
+        title: "Changes And Contact",
+        content: [
+          "If a later version of Tockwood changes any of this, this page will be updated before that version is released.",
+          "Questions about privacy in Tockwood can be sent through the contact form on this website.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "merrypane",
     name: "Merrypane",
     updated: "December 2026",
