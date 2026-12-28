@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { amazonApps } from "@/lib/amazon-apps";
 import { apps } from "@/lib/apps";
 import { blogPosts } from "@/lib/data";
 import { blogContent } from "@/lib/blog-content";
@@ -50,8 +51,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     }));
 
-  const appRoutes = apps.map((app) => ({
-    url: `${base}/apps/${app.slug}`,
+  const appSlugs = new Set([...apps, ...amazonApps].map((app) => app.slug));
+  const appRoutes = [...appSlugs].map((slug) => ({
+    url: `${base}/apps/${slug}`,
     lastModified: new Date("2026-12-28"),
     changeFrequency: "monthly" as const,
     priority: 0.6,

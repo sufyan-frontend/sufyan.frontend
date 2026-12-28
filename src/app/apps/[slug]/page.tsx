@@ -1,12 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import AmazonAppPage from "@/components/AmazonAppPage";
 import Reveal from "@/components/Reveal";
+import { amazonApps, getAmazonApp } from "@/lib/amazon-apps";
+import { amazonAppDetails } from "@/lib/amazon-app-details";
 import { apps, getApp } from "@/lib/apps";
 import { siteUrl } from "@/lib/data";
 
 export function generateStaticParams() {
-  return apps.map((a) => ({ slug: a.slug }));
+  const slugs = new Set([...apps, ...amazonApps].map((a) => a.slug));
+  return [...slugs].map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({
@@ -16,7 +20,28 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const app = getApp(slug);
-  if (!app) return { title: "App not found" };
+  if (!app) {
+    const amazonApp = getAmazonApp(slug);
+    if (!amazonApp) return { title: "App not found" };
+
+    const { summary } = amazonAppDetails[slug];
+    const url = `${siteUrl}/apps/${slug}`;
+    // Google shows about 155 characters, so cut there, at the end of a word.
+    const description = summary.length > 155 ? `${summary.slice(0, 154).replace(/[\s,.:;]+\S*$/, "")}…` : summary;
+    return {
+      title: { absolute: `${amazonApp.name}: ${amazonApp.tagline} | Sufyan Frontend` },
+      description,
+      keywords: [amazonApp.name, `${amazonApp.name} app`, amazonApp.tagline, "Amazon Appstore", "Sufyan Frontend"],
+      alternates: { canonical: url },
+      openGraph: {
+        title: `${amazonApp.name}: ${amazonApp.tagline}`,
+        description,
+        url,
+        images: [{ url: `${siteUrl}/apps/icons/${slug}.webp`, width: 168, height: 168, alt: `${amazonApp.name} app icon` }],
+      },
+      twitter: { card: "summary" },
+    };
+  }
   return {
     title: { absolute: `${app.name} — Download & Guide | Muhammad Sufyan` },
     description: app.summary,
@@ -38,7 +63,11 @@ export default async function AppGuidePage({
 }) {
   const { slug } = await params;
   const app = getApp(slug);
-  if (!app) notFound();
+  if (!app) {
+    const amazonApp = getAmazonApp(slug);
+    if (!amazonApp) notFound();
+    return <AmazonAppPage app={amazonApp} />;
+  }
 
   const schema = {
     "@context": "https://schema.org",

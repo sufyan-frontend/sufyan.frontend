@@ -59,7 +59,7 @@ const appsSchema = {
         author: { "@id": `${siteUrl}/#person` },
         offers: { "@type": "Offer", price: a.price, priceCurrency: "USD", url: amazonUrl(a) },
         installUrl: amazonUrl(a),
-        url: `${siteUrl}/apps#${a.slug}`,
+        url: `${siteUrl}/apps/${a.slug}`,
       },
     })),
     ...freeApps.map((a, i) => ({
@@ -104,8 +104,8 @@ export default function AppsPage() {
           <Reveal>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-surface/70 sm:text-lg">
               {amazonApps.length} of my apps are live on the Amazon Appstore, for Fire TV, Fire tablets
-              and Android. Pick one to see it on Amazon. Further down are my Android tools with
-              full step-by-step guides.
+              and Android. Tap a name to read about the app, or go straight to Amazon. Further down
+              are my Android tools with full step-by-step guides.
             </p>
           </Reveal>
           <Reveal>
@@ -133,12 +133,7 @@ export default function AppsPage() {
               .filter((a) => a.group === g.id)
               .map((a) => (
                 <li key={a.asin} id={a.slug} className="scroll-mt-24">
-                  <a
-                    href={amazonUrl(a)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex h-full items-center gap-4 rounded-2xl border border-white/8 bg-card p-4 transition-colors duration-300 hover:border-primary/40"
-                  >
+                  <div className="flex h-full items-center gap-4 rounded-2xl border border-white/8 bg-card p-4 transition-colors duration-300 hover:border-primary/40">
                     <Image
                       src={`/apps/icons/${a.slug}.webp`}
                       alt={`${a.name} app icon`}
@@ -148,14 +143,26 @@ export default function AppsPage() {
                       className="h-16 w-16 shrink-0 rounded-xl"
                     />
                     <div className="min-w-0 flex-1">
-                      <h3 className="text-base font-semibold text-surface">{a.name}</h3>
+                      <h3 className="text-base font-semibold text-surface">
+                        <Link href={`/apps/${a.slug}`} prefetch={false} className="transition-colors hover:text-primary">
+                          {a.name}
+                        </Link>
+                      </h3>
                       <p className="mt-0.5 text-xs leading-snug text-surface/60">{a.tagline}</p>
                       <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
                         <span className="font-semibold text-amber-300">${a.price}</span>
-                        <span className="font-medium text-primary group-hover:underline">Get it on Amazon</span>
+                        <a
+                          href={amazonUrl(a)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`Get ${a.name} on Amazon`}
+                          className="py-1 font-medium text-primary hover:underline"
+                        >
+                          Get it on Amazon
+                        </a>
                       </p>
                     </div>
-                  </a>
+                  </div>
                 </li>
               ))}
           </ul>

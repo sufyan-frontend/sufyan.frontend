@@ -1,7 +1,8 @@
 // Apps by Muhammad Sufyan that are live on the Amazon Appstore, shown on /apps.
 //
-// To add an app: append one line here and put its icon (168 x 168 webp) in
-// public/apps/icons/<slug>.webp. The count, the page and the SEO data follow.
+// To add an app: append one line here, put its icon (168 x 168 webp) in
+// public/apps/icons/<slug>.webp and add its text in amazon-app-details.ts.
+// The count, its own page (/apps/<slug>), the sitemap and the SEO data follow.
 // Prices are the amazon.com prices of 28 Dec 2026; edit them here when they change.
 
 export type AmazonAppGroup = "tv" | "kids" | "games" | "tools";
@@ -101,5 +102,7 @@ export const amazonApps: AmazonApp[] = [
   { slug: "invoice-maker", name: "Invoice Maker", tagline: "Invoices, Receipts & Estimates", price: "4.99", asin: "B0HKWVRD45", group: "tools" },
   { slug: "scan-studio", name: "Scan Studio", tagline: "PDF Document Scanner", price: "2.99", asin: "B0HKFB7Y8M", group: "tools" },
 ];
+
+export const getAmazonApp = (slug: string) => amazonApps.find((a) => a.slug === slug);
 
 export const amazonUrl = (app: AmazonApp) => `https://www.amazon.com/dp/${app.asin}`;
