@@ -48,7 +48,7 @@ export default async function AppGuidePage({
     applicationCategory: "UtilitiesApplication",
     description: app.summary,
     softwareVersion: app.version,
-    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+    offers: { "@type": "Offer", price: app.free ? "0" : (app.price ?? "0").replace("$", ""), priceCurrency: "USD" },
     url: `${siteUrl}/apps/${app.slug}`,
   };
 

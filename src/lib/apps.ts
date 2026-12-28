@@ -456,8 +456,8 @@ export const apps: PortfolioApp[] = [
     minAndroid: "Android 5.1 (API 22)",
     pkg: "com.sufyan.gamenight",
     free: false,
-    price: "€3.49",
-    storeUrl: "https://www.amazon.fr/dp/B0HKTFPKWL",
+    price: "$3.79",
+    storeUrl: "https://www.amazon.com/dp/B0HKTFPKWL",
     offline: true,
     features: [
       "46 games: board, card, party, arcade and puzzle",
@@ -527,7 +527,8 @@ export const apps: PortfolioApp[] = [
     minAndroid: "Android 7.0 (API 24)",
     pkg: "com.sufyan.invoice",
     free: false,
-    price: "$9.99",
+    price: "$4.99",
+    storeUrl: "https://www.amazon.com/dp/B0HKWVRD45",
     offline: true,
     features: [
       "Invoices, receipts and estimates, each a real PDF",

@@ -25,6 +25,7 @@ export const skills = [
   { name: 'React.js', level: 90, category: 'Framework' },
   { name: 'Next.js', level: 88, category: 'Framework' },
   { name: 'React Native', level: 75, category: 'Framework' },
+  { name: 'Android & Fire TV (Kotlin)', level: 85, category: 'Framework' },
   { name: 'Vue.js', level: 70, category: 'Framework' },
   { name: 'Tailwind CSS', level: 92, category: 'Styling' },
   { name: 'Bootstrap', level: 84, category: 'Styling' },
@@ -274,8 +275,9 @@ export const services = [
 // wording used anywhere the stat has room to breathe.
 export const heroStats = [
   { value: '13+', label: 'Live Projects Shipped', shortLabel: 'Projects' },
-  { value: '10+', label: 'Technologies Mastered', shortLabel: 'Technologies' },
+  { value: '76', label: 'Apps Live on the Amazon Appstore', shortLabel: 'Amazon Apps' },
   { value: '2+ yrs', label: 'Production Experience', shortLabel: 'Experience' },
+  { value: '10+', label: 'Technologies Mastered', shortLabel: 'Technologies' },
   { value: '100%', label: 'Responsive & SEO-Ready', shortLabel: 'Responsive' },
 ];
 

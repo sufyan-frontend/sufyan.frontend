@@ -417,7 +417,7 @@ export default function Services() {
             <div className="flex-1">
               <h2 className="text-xl font-bold text-surface">Beyond the web — Android apps</h2>
               <p className="text-surface/60 text-sm mt-1">
-                I also build native Android tools — file sharing, phone &amp; laptop control, and an AI phone agent. Free APKs with full setup guides.
+                I also build native Android and Fire TV apps in Kotlin. 76 of them are live on the Amazon Appstore, and there are free APKs with full setup guides too.
               </p>
             </div>
             <span className="inline-flex items-center gap-1.5 text-accent font-semibold text-sm shrink-0 group-hover:gap-2.5 transition-all">

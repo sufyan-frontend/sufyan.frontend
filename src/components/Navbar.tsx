@@ -9,6 +9,7 @@ const navLinks = [
   { href: "/about", label: "About" },
   { href: "/projects", label: "Projects" },
   { href: "/services", label: "Services" },
+  { href: "/apps", label: "Apps" },
   { href: "/reviews", label: "Reviews" },
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
@@ -58,7 +59,8 @@ export default function Navbar() {
           {/* Desktop nav */}
           <ul className="hidden md:flex items-center gap-0.5" role="list">
             {navLinks.map((link) => (
-              <li key={link.href}>
+              // No room for an eighth link between 768 and 1023 px; the footer has it there.
+              <li key={link.href} className={link.href === "/apps" ? "hidden lg:block" : undefined}>
                 <Link
                   href={link.href}
                   className={`px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 ${

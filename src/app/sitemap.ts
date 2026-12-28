@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { apps } from "@/lib/apps";
 import { blogPosts } from "@/lib/data";
 import { blogContent } from "@/lib/blog-content";
 
@@ -19,6 +20,7 @@ const routes: Array<{
   { path: "/",         freq: "monthly", priority: 1.0, lastMod: "2026-06-09" },
   { path: "/about",    freq: "monthly", priority: 0.9, lastMod: "2026-06-09" },
   { path: "/projects", freq: "monthly", priority: 0.9, lastMod: "2026-06-09" },
+  { path: "/apps",     freq: "weekly",  priority: 0.9, lastMod: "2026-12-28" },
   { path: "/cv",       freq: "monthly", priority: 0.8, lastMod: "2026-06-25" },
   { path: "/book",     freq: "monthly", priority: 0.7, lastMod: "2026-06-26" },
   { path: "/services", freq: "monthly", priority: 0.8, lastMod: "2026-06-11" },
@@ -48,5 +50,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     }));
 
-  return [...staticRoutes, ...blogRoutes];
+  const appRoutes = apps.map((app) => ({
+    url: `${base}/apps/${app.slug}`,
+    lastModified: new Date("2026-12-28"),
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
+
+  return [...staticRoutes, ...appRoutes, ...blogRoutes];
 }

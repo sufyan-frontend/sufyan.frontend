@@ -107,6 +107,87 @@ Tools & Workflow:
 - [Contact](https://sufyan-frontend.vercel.app/contact) — Hire Muhammad Sufyan for freelance or full-time frontend work
 - [CV / Resume](https://sufyan-frontend.vercel.app/cv) — Online CV of Muhammad Sufyan: profile, work experience, technical skills, projects, certifications, and one-page PDF download
 
+## Apps on the Amazon Appstore
+
+Muhammad Sufyan (developer name on Amazon: Sufyan Frontend) has made 76 apps that are live on the Amazon Appstore for Fire TV, Fire tablets and Android. All of them, with icons and prices: https://sufyan-frontend.vercel.app/apps
+
+- [Signdeck](https://www.amazon.com/dp/B0HPKX7D6Y): Digital Signage & Menu Board
+- [Auraframe](https://www.amazon.com/dp/B0HSNQLN1Z): Photo Frame & Art Slideshow for TV
+- [Frameside](https://www.amazon.com/dp/B0HNC9B9XG): Photo Frame & Slideshow for TV
+- [Drift Off](https://www.amazon.com/dp/B0HN5JM669): Sleep Timer for TV
+- [Pawview](https://www.amazon.com/dp/B0H8QMHB6S): TV for Cats & Dogs Home Alone
+- [Muselight](https://www.amazon.com/dp/B0HTK7RFQB): Art Frame & Famous Paintings for TV
+- [Calmview](https://www.amazon.com/dp/B0HCQVSDPG): Relaxing Scenes, Fireplace & Sleep Sounds for TV
+- [Tallyrise](https://www.amazon.com/dp/B0HSJZ2P36): Sales Goal & Leaderboard for TV
+- [CCTV Wall Pro](https://www.amazon.com/dp/B0HJXY3XTK): IP Camera Viewer for TV
+- [Vigil](https://www.amazon.com/dp/B0H7XHKL39): IP Camera Viewer for TV
+- [Repwall](https://www.amazon.com/dp/B0HS17J7NZ): Gym Timer & HIIT Interval Timer
+- [Mantel](https://www.amazon.com/dp/B0HN8893XN): TV Clock & Weather
+- [Countdown Studio](https://www.amazon.com/dp/B0HN99M88X): Christmas & New Year Countdown for TV
+- [Weatherpane](https://www.amazon.com/dp/B0HSCJW7D8): Weather Forecast & Station for TV
+- [Kitestep](https://www.amazon.com/dp/B0HD5TFX98): Visual Schedule & Routine Chart for TV
+- [Arena Scoreboard](https://www.amazon.com/dp/B0HN8F6K66): Score Keeper for TV
+- [Lampside](https://www.amazon.com/dp/B0HXGCQT49): TV Light Simulator, Looks Like Someone's Home
+- [Albumlatch](https://www.amazon.com/dp/B0HXG7YQQW): Photo & Video Gallery with Folder Lock
+- [Clatterboard](https://www.amazon.com/dp/B0HXFX6X7Y): Split-Flap Message Board & Flip Clock for TV
+- [Fondframe](https://www.amazon.com/dp/B0HX9X8SML): Digital Photo Frame & Slideshow for TV
+- [Feltclock](https://www.amazon.com/dp/B0HX4P9T2Q): Poker Timer & Blind Clock for TV
+- [CamDeck](https://www.amazon.com/dp/B0HX4LHLJD): NVR & IP Camera Viewer for TV - CCTV, DVR, RTSP & ONVIF
+- [Sightboard](https://www.amazon.com/dp/B0HW567PPW): Eye Chart & Vision Screening for TV
+- [Screenwise](https://www.amazon.com/dp/B0HVZ1N1JX): Kids' TV Time Limit for Fire TV
+- [Recview](https://www.amazon.com/dp/B0HVQYVSRW): NVR & DVR Camera Viewer for TV
+- [Reelnook](https://www.amazon.com/dp/B0HTS86BR6): Media Player for PC, NAS & Plex
+- [Merrycall](https://www.amazon.com/dp/B0HTKDM13T): Christmas Picture Bingo for TV
+- [Dialglow](https://www.amazon.com/dp/B0HTKDJSMS): World Radio for TV
+- [Drift Off Pro](https://www.amazon.com/dp/B0HTKBPX1T): Sleep Timer & Sleep Sounds for TV
+- [Yuleglow](https://www.amazon.com/dp/B0HTK9P6SS): Christmas Fireplace & New Year Countdown for TV
+- [Nightcap](https://www.amazon.com/dp/B0HSNMHDJM): Sleep Timer & Sleep Sounds for TV
+- [Hallcall](https://www.amazon.com/dp/B0HS1KC52D): Bingo Caller for TV
+- [HomeBoard TV](https://www.amazon.com/dp/B0H7MD9NH2): Clock, Calendar & Timer Dashboard
+- [Alif Bay](https://www.amazon.com/dp/B0HKV97Y3D): Arabic Alphabet for Kids
+- [Crayon Trail](https://www.amazon.com/dp/B0HQ4YLN2T): ABC Letter Tracing for Kids
+- [Little Learners](https://www.amazon.com/dp/B0HLQDTR77): ABC, Alif Baa & 123 - Kids English, Urdu & Math
+- [My Drawing](https://www.amazon.com/dp/B0HQ7MH2MF): Drawing & Coloring for Kids
+- [Chompy Fish](https://www.amazon.com/dp/B0HM45Z194): Hungry Fish Game for Kids
+- [Starbright Kids](https://www.amazon.com/dp/B0HLLQCLLX): ABC, Reading & Math Learning
+- [Splash Pals](https://www.amazon.com/dp/B0HD19NGYQ): Coloring Book for Kids
+- [Walnut Chess](https://www.amazon.com/dp/B0HLMR2Q9K): Play, Puzzles & Learn
+- [Jade Mahjong](https://www.amazon.com/dp/B0HKYW2ZG8): Solitaire Tile Match
+- [Word Search Treasury](https://www.amazon.com/dp/B0HL9B1BWL): 480 Puzzles
+- [Masterpiece Jigsaw](https://www.amazon.com/dp/B0HL4SZWQT): Art & Nature Puzzles
+- [Game Night](https://www.amazon.com/dp/B0HKTFPKWL): Ludo, Carrom, Chess & Party Games
+- [Jewel Caravan](https://www.amazon.com/dp/B0HL9452TD): Match 3 Puzzle Journey
+- [Chimes](https://www.amazon.com/dp/B0HQ4N19VM): Mahjong Solitaire & Tile Match
+- [Royal Chess 3D](https://www.amazon.com/dp/B0HMJKBZ4R): 3D Chess Game
+- [Topple Cannon](https://www.amazon.com/dp/B0HMG8FBDW): Knock Down 3D
+- [Jelly Jewels](https://www.amazon.com/dp/B0HM8HQL8X): Match 3 Puzzle
+- [Starblaze](https://www.amazon.com/dp/B0HM8F296G): Galaxy Shooter
+- [Fib Party](https://www.amazon.com/dp/B0HLSWSMC9): Bluff & Trivia Game
+- [Timber Blocks](https://www.amazon.com/dp/B0HLGMD8DY): Calm Block Puzzle, No Ads
+- [Iron Arena 3D](https://www.amazon.com/dp/B0H21M9PHX): Robot Shooter
+- [Glowscope](https://www.amazon.com/dp/B0HNLP6RWC): Kaleidoscope & Mirror Drawing
+- [Tilevoice AAC](https://www.amazon.com/dp/B0HP5KS6RJ): Speech & Communication Board
+- [Clayframe](https://www.amazon.com/dp/B0HMPG2718): Stop Motion Studio
+- [Voice Studio](https://www.amazon.com/dp/B0HKX4NRZX): Voice Changer & Effects
+- [Talkbloom AAC](https://www.amazon.com/dp/B0HSJ83679): Talker & Speech Communication Board
+- [Markleaf](https://www.amazon.com/dp/B0HS24974S): PDF Editor - Fill, Sign & Annotate
+- [Hearth](https://www.amazon.com/dp/B0HLDTPKCV): Recipe Keeper, Meal Planner & Shopping List
+- [QR Studio](https://www.amazon.com/dp/B0HK8PKBBB): QR Code Maker
+- [DrawPad](https://www.amazon.com/dp/B0HJP273CY): Draw on Screen
+- [Noorvia](https://www.amazon.com/dp/B0HV4Q3RFY): Quran, Hadith & Prayer Times
+- [Daywise](https://www.amazon.com/dp/B0HPDQJKLK): Dementia Clock & Day Calendar
+- [Button Rescue](https://www.amazon.com/dp/B0HP62JVV8): Power Button & Volume Button
+- [Stagelight](https://www.amazon.com/dp/B0HP3LGTJB): Sheet Music Reader & Page Turner
+- [Lobbylog](https://www.amazon.com/dp/B0HP31G8VK): Visitor Sign In & Check-In Kiosk
+- [Hush Diary](https://www.amazon.com/dp/B0HNGVR37J): Diary with Lock & Mood Journal
+- [Brisk](https://www.amazon.com/dp/B0HNGR2X3J): QR Code Scanner & QR Code Maker
+- [Lumen Calculator](https://www.amazon.com/dp/B0HMXFHD9N): Scientific, Graphing & Converter
+- [Cubit 3D](https://www.amazon.com/dp/B0HMD9WZ8B): Volume & Material Calculator
+- [Moonling](https://www.amazon.com/dp/B0HLGFRW78): Baby Tracker - Feeding, Sleep & Diapers
+- [Budget Nest](https://www.amazon.com/dp/B0HLF2ZXV1): Budget Planner & Expense Tracker
+- [Invoice Maker](https://www.amazon.com/dp/B0HKWVRD45): Invoices, Receipts & Estimates
+- [Scan Studio](https://www.amazon.com/dp/B0HKFB7Y8M): PDF Document Scanner
+
 ## Production Projects
 
 Live projects built and maintained by Muhammad Sufyan:

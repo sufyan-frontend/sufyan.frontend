@@ -103,7 +103,7 @@ const faqSchema = {
     {
       "@type": "Question",
       name: "What projects has Muhammad Sufyan built?",
-      acceptedAnswer: { "@type": "Answer", text: "Muhammad Sufyan has built Alif Laila Education Platform (aliflaila.app), Ehya Education Platform (ehya.com.pk), Classmate Portal (classmate.ehya.com.pk), FieldX AI (fieldxai.com), TillShop Technologies (tillshoptechnologies.com), and several other live production websites." },
+      acceptedAnswer: { "@type": "Answer", text: "Muhammad Sufyan has built Alif Laila Education Platform (aliflaila.app), Ehya Education Platform (ehya.com.pk), Classmate Portal (classmate.ehya.com.pk), FieldX AI (fieldxai.com), TillShop Technologies (tillshoptechnologies.com), and several other live production websites. He has also made 76 apps that are live on the Amazon Appstore for Fire TV, Fire tablets and Android: https://sufyan-frontend.vercel.app/apps." },
     },
   ],
 };

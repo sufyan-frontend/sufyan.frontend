@@ -137,12 +137,13 @@ const personSchema = {
     "Responsive Design", "UI/UX Implementation", "Vercel Deployment",
     "Core Web Vitals", "SEO Optimization", "Performance Optimization",
     "Education Platform Development", "Dashboard Development",
+    "Android App Development", "Fire TV App Development", "Kotlin", "Jetpack Compose",
   ],
   hasOccupation: {
     "@type": "Occupation",
     name: "Frontend Developer",
     occupationLocation: { "@type": "City", name: "Lahore" },
-    skills: "React.js, Next.js, JavaScript, TypeScript, Tailwind CSS, REST APIs, Git, Vercel",
+    skills: "React.js, Next.js, JavaScript, TypeScript, Tailwind CSS, REST APIs, Git, Vercel, Kotlin, Android, Fire TV",
   },
   worksFor: {
     "@type": "Organization",

@@ -190,7 +190,7 @@ export default function Projects() {
               { href: "/", label: "Home", desc: "Portfolio overview" },
               { href: "/about", label: "About", desc: "My background" },
               { href: "/services", label: "Services", desc: "What I offer" },
-              { href: "/apps", label: "Apps", desc: "Free Android apps" },
+              { href: "/apps", label: "Apps", desc: "76 on Amazon" },
               { href: "/blog", label: "Blog", desc: "53 dev articles" },
               { href: "/contact", label: "Contact", desc: "Hire me" },
             ].map(({ href, label, desc }) => (
