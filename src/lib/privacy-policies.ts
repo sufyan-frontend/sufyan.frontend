@@ -7758,6 +7758,114 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
     ],
   },
   {
+    slug: "backreel",
+    name: "Backreel",
+    updated: "December 2026",
+    description:
+      "What Backreel, the camera recorder for Fire TV, Fire tablets and phones, does and does not collect. Your cameras are recorded on your own device over your home network; no video is sent to the developer.",
+    intro:
+      "Backreel shows the security cameras on your home network on your TV, tablet or phone, records them on that device, and lets you go back in time. There is no account and there are no servers: the video travels from your cameras to your device over your own Wi-Fi and stays there. This page sets out exactly what the app keeps, what it connects to and why.",
+    sections: [
+      {
+        title: "What Backreel Collects",
+        content: [
+          "Nothing is sent to the developer. Backreel has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind.",
+          "Camera video, recordings, saved clips, camera addresses and passwords are never sent to the developer or to any server on the internet.",
+        ],
+      },
+      {
+        title: "What Is Recorded",
+        content: [
+          "Backreel records the picture of the cameras you add, on your own device, so that you can go back in time. No sound is recorded. Recording begins when you add a camera, and it can be switched off for one camera or for all of them. Backreel never starts recording by itself when the device is switched on.",
+          "While Backreel records and you open another app, the recording goes on and a notification says so. When you leave Backreel, it asks whether to keep recording or to stop.",
+          "The recordings are kept in the app's own private storage or, when you choose it, in the app's folder on your USB drive. The oldest ones are deleted by the app when room is needed or when they reach the age you chose. You can delete the recordings of one camera or all of them at any time under Storage and Cameras.",
+        ],
+      },
+      {
+        title: "How Movement Is Found",
+        content: [
+          "To mark movement, the app compares small, gray copies of the camera pictures with each other, or the sizes of the compressed pictures, on the device. It does not recognise faces, people or number plates, and the gray copies are not kept.",
+        ],
+      },
+      {
+        title: "What Else Stays On The Device",
+        content: [
+          "The list What happened: the camera's name, the time and up to 3 small pictures of every movement, for at most 60 days. You can clear the list at any time.",
+          "Saved clips: they stay in the app's private storage until you delete them.",
+          "The cameras you add (their name, brand, IP address, port, channel and stream address), the camera login, the parts of the picture you chose, and your settings.",
+          "Camera passwords are stored encrypted, on Android 6 and later with a key kept in the Android Keystore of the device. The app's data is excluded from device backups, and uninstalling the app deletes everything it kept on the device.",
+        ],
+      },
+      {
+        title: "USB Drives",
+        content: [
+          "Recordings and clips on a USB drive are not encrypted. Whoever has the drive can look at them. Keep the drive in a safe place, and delete the recordings under Storage before you give it away.",
+        ],
+      },
+      {
+        title: "What Backreel Connects To",
+        content: [
+          "Only the cameras and recorders on your own network: Backreel receives their video (RTSP), asks them for still pictures and stream details (HTTP and ONVIF) with the login you typed, and, when you choose Find my cameras, asks the devices on your Wi-Fi whether they are cameras (ONVIF discovery and a check of the video port).",
+          "Backreel does not connect to the internet on its own. It does not work with cameras that send their video only to their company's servers, and never asks for an account with any camera company.",
+        ],
+      },
+      {
+        title: "Using A Phone",
+        content: [
+          "Optional. While you add a camera, or when you choose Send to a phone for a clip, Backreel opens a small page on your home network, shown as a QR code. The page is only reachable on your own network, needs a secret code that is new each time, and closes by itself after 10 minutes or when you leave that screen. What you type goes only to the TV, and a clip goes only from the TV to the phone that opened the page. You can switch off the page for adding cameras in Settings; everything also works with the remote alone.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Internet: to reach your cameras and recorders on your home network. Network state and Wi-Fi state: to know the TV's own address and whether a camera is on the same network. Wi-Fi multicast: to find ONVIF cameras when you choose Find my cameras. Foreground service and wake lock: to keep recording your cameras when another app is open. Backreel asks for no camera, microphone, contacts, location, account or phone permission.",
+        ],
+      },
+      {
+        title: "Other People In Your Recordings",
+        content: [
+          "You decide where your cameras look. In many places there are rules about filming streets, neighbours, visitors or employees. Please follow the rules where you live.",
+        ],
+      },
+      {
+        title: "Contact Support",
+        content: [
+          "If you choose Contact support, Backreel prepares an email for you to send yourself (on a TV, by a QR code you scan with your phone). It contains the device model, the Android version, the app version and the camera's brand, port, channel, video type and which check failed. It never contains the camera's address or password, or any picture. Nothing is sent unless you send that email.",
+        ],
+      },
+      {
+        title: "Links That Leave The App",
+        content: [
+          "Rate Backreel and More apps open the Amazon Appstore; Privacy opens this page in the device's browser. They only open when you choose them.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Backreel is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Backreel is a tool for adults who own security cameras and is not directed at children. It collects nothing from anyone, child or adult.",
+        ],
+      },
+      {
+        title: "Changes",
+        content: [
+          "If a future version of Backreel ever collects anything, this page will be updated before that version is released, and the change will be described plainly here.",
+        ],
+      },
+      {
+        title: "Contact",
+        content: [
+          "For any privacy question about Backreel, email sufyantechsolutions@gmail.com with the subject line: Backreel Privacy.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "twigsnap",
     name: "Twigsnap",
     updated: "December 2026",
