@@ -8067,6 +8067,79 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "tilewander",
+    name: "Tilewander",
+    updated: "December 2026",
+    description:
+      "What Tilewander, the journey through pictures made of your photos for TVs, tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no online service. Your photos stay on your device.",
+    intro:
+      "Tilewander makes large pictures out of hundreds of small photos and travels through them. Your photos stay on the device that shows them. The app has no account and no servers. This page sets out what it uses, what it keeps on the device, and when it uses your home network.",
+    sections: [
+      {
+        title: "What Tilewander Collects",
+        content: [
+          "Nothing about you. Tilewander has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives your photos or any other data, and nothing is sold or shared.",
+        ],
+      },
+      {
+        title: "Your Photos",
+        content: [
+          "When you want to use your own photos, Android asks you whether the app may see them. The app then lists the photos of the device and of USB drives by folder, and shows the albums you tick. It reads them where they are and does not change, move or delete them. So that the next start is quick, it keeps very small copies of them in its own private storage, never more than 2,400.",
+          "To show the month under a photo, the app uses the date it was taken. It does not read or keep the place where a photo was taken.",
+          "If you say no, the rest of the app still works with the paintings, the sample photos and photos from a phone.",
+          "If you choose Keep this mosaic as a picture, the app saves that one picture in the folder Tilewander among the pictures of your device. On older Android versions it asks for the permission to save files first.",
+        ],
+      },
+      {
+        title: "Photos From A Phone",
+        content: [
+          "If you open the screen From a phone, the app shows a square code and opens a small web page inside your home network. Someone in the same Wi-Fi who has the code can send photos to that screen with the camera and browser of their phone.",
+          "These photos go directly from the phone to the device that runs Tilewander and are kept there in the app's own private storage. They do not travel over the internet and no other company is involved. The page works only while that screen is open, and its address contains a random key that is new every time the app starts.",
+          "Inside your home network the photos are sent without encryption, as is usual between devices at home. Please use a Wi-Fi you trust.",
+        ],
+      },
+      {
+        title: "Network Permissions",
+        content: [
+          "The app asks for network access only for the page described above and to find out the address of the device in your home network. It never contacts a server on the internet.",
+          "The app does not use the camera, the microphone or your contacts, and it does not ask for your location.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: your settings, which photos you hid or marked as favorites, the photos that came from a phone, the small copies described above, and a small count that decides when to ask for a rating.",
+          "The app's data is excluded from device backups. You can delete the photos from a phone in the app. Uninstalling the app deletes everything it kept; your photos on the device and on USB drives, and the mosaics you kept, are not touched.",
+        ],
+      },
+      {
+        title: "Links Out Of The App",
+        content: [
+          "Rate Tilewander and More apps open the Amazon Appstore on your device, or its web page in a browser. What happens there is covered by Amazon's own privacy notice. Tilewander passes nothing about you along.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Tilewander is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Tilewander collects no information from anyone, including children.",
+        ],
+      },
+      {
+        title: "Changes And Contact",
+        content: [
+          "If a later version of Tilewander changes any of this, this page will be updated before that version is released.",
+          "Questions about privacy in Tilewander can be sent through the contact form on this website.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
