@@ -7844,6 +7844,64 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "swaybeam",
+    name: "Swaybeam",
+    updated: "December 2026",
+    description:
+      "What Swaybeam, the light bar for TVs, tablets and phones, does and does not collect. It collects nothing: no account, no internet, no ads, no tracking and no notes about sessions.",
+    intro:
+      "Swaybeam moves a light from side to side over the screen and plays a sound on the same side. It has no account and no servers, and it asks for no permission. This page sets out what it keeps on the device and what it does not do.",
+    sections: [
+      {
+        title: "What Swaybeam Collects",
+        content: [
+          "Nothing about you or your clients. Swaybeam has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives any data from the app, and nothing is sold or shared.",
+          "The app can't go online: it doesn't ask for internet access. It does not use the camera, the microphone, your contacts, your files or your location.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: your setups with the name you chose from the list, the light, speed, sound and sets of each one, a few switches, and a small count that decides when to ask for a rating.",
+          "The names of the setups are picked from a list of neutral names, so no real name has to be entered anywhere.",
+          "Swaybeam keeps no record of sessions: not when it was used, not for how long, and not with which setup. The numbers on the screen are gone when the app is closed.",
+          "The app's data is excluded from device backups. Uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Not A Medical Device",
+        content: [
+          "Swaybeam is a light and a sound. It does not examine or treat anything, gives no advice about health and does not ask for or process any health data.",
+        ],
+      },
+      {
+        title: "Links Out Of The App",
+        content: [
+          "Rate Swaybeam and More apps open the Amazon Appstore on your device, or its web page in a browser. What happens there is covered by Amazon's own privacy notice. Swaybeam passes nothing about you along.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Swaybeam is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Swaybeam collects no information from anyone, including children.",
+        ],
+      },
+      {
+        title: "Changes And Contact",
+        content: [
+          "If a later version of Swaybeam changes any of this, this page will be updated before that version is released.",
+          "Questions about privacy in Swaybeam can be sent through the contact form on this website.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
