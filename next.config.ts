@@ -52,6 +52,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // DrawPad is sold on Amazon only; old links to its APK open its page.
+      { source: "/apps/drawpad.apk", destination: "/apps/drawpad", permanent: true },
       // Older, thinner posts were superseded by newer versions and are noindexed.
       // 301 them to their replacements so links/crawlers don't dead-end.
       { source: "/blog/react-performance", destination: "/blog/react-performance-2026", permanent: true },

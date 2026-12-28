@@ -291,8 +291,9 @@ export const apps: PortfolioApp[] = [
     size: "6.4 MB",
     minAndroid: "Android 7 (API 24)",
     pkg: "com.sufyan.drawpad",
-    apk: "/apps/drawpad.apk",
-    free: true,
+    free: false,
+    price: "$5.00",
+    storeUrl: "https://www.amazon.com/dp/B0HJP273CY",
     offline: true,
     features: [
       "Draw on top of any app — the marks float over whatever is on screen",
@@ -313,8 +314,7 @@ export const apps: PortfolioApp[] = [
       "Optional: DrawPad turned on in Accessibility, only if you want to draw over the notification shade too",
     ],
     install: [
-      "Download the APK and open it on the phone.",
-      "If Android warns \"unknown source\", allow this app to install.",
+      "Get DrawPad from the Amazon Appstore. It installs by itself after you buy it.",
       "Open DrawPad — the canvas is ready straight away.",
     ],
     guide: [
@@ -376,9 +376,8 @@ export const apps: PortfolioApp[] = [
     minAndroid: "Android 7 (API 24)",
     pkg: "com.sufyan.qr",
     free: false,
-    price: "$4.99",
-    storeUrl: "https://sufjutt.gumroad.com/l/qrcode-genrater",
-    storeName: "Gumroad",
+    price: "$1.55",
+    storeUrl: "https://www.amazon.com/dp/B0HK8PKBBB",
     offline: true,
     features: [
       "Ten content types — text, number, link, call, SMS, WhatsApp, e-mail, Wi-Fi, contact, location",
@@ -397,9 +396,7 @@ export const apps: PortfolioApp[] = [
       "About 5 MB of space",
     ],
     install: [
-      "Buy QR Studio on Gumroad, then open the receipt email on the phone and tap Download QR Studio.",
-      "Unzip the download and tap QR-Studio-1.0.apk.",
-      'If Android warns about an "unknown source", allow this app to install.',
+      "Get QR Studio from the Amazon Appstore. It installs by itself after you buy it.",
       "Open QR Studio and pick your language on the first screen.",
     ],
     guide: [
