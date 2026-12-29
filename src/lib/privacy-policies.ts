@@ -8358,6 +8358,111 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "stillwake",
+    name: "Stillwake",
+    updated: "December 2026",
+    description:
+      "What the Stillwake living paintings app does and does not collect. It has no internet access and asks for no permissions, so nothing can leave the device.",
+    intro:
+      "Stillwake brings famous paintings to life with gentle animation on Fire TV, Fire tablets and Android. Brush strokes sway, stars turn and lights flicker. It collects nothing, sends nothing and has no account, and it does not ask for a single Android permission. This page sets out exactly what the app can and cannot do.",
+    sections: [
+      {
+        title: "What Stillwake Collects",
+        content: [
+          "Nothing. Stillwake has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. It never asks for a name, email, photo, voice or location.",
+          "The app does not request the INTERNET permission. It has no technical ability to send anything anywhere, and it works fully offline.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "The app remembers a few settings in its own private storage: the chosen animation speed, screen brightness, whether the clock and painting title are shown, the clock format, and the sleep-timer preference.",
+          "That is the complete list. There are no names, device identifiers, timestamps or usage statistics. The data is excluded from Android and Amazon backups and device transfer, other apps cannot read it, and it is deleted when the app is uninstalled.",
+        ],
+      },
+      {
+        title: "Permissions In Full",
+        content: [
+          "None. The app declares no Android permissions: not internet, storage, camera, microphone, contacts, location or phone. Every painting, texture and animation is bundled inside the app.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Stillwake is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Stillwake collects no information from anyone, including children.",
+        ],
+      },
+      {
+        title: "Changes And Contact",
+        content: [
+          "If a later version of Stillwake changes any of this, this page will be updated before that version is released.",
+          "Questions about privacy in Stillwake can be sent through the contact form on this website.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "gleamglass",
+    name: "Gleamglass",
+    updated: "December 2026",
+    description:
+      "What Gleamglass, the kaleidoscope and patterns app for TVs, tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no internet connection. Your settings stay on your device.",
+    intro:
+      "Gleamglass fills a screen with slowly shifting kaleidoscope patterns. Everything is drawn by the device itself. The app has no internet permission and no servers. This page sets out what it keeps on the device and what it does not do.",
+    sections: [
+      {
+        title: "What Gleamglass Collects",
+        content: [
+          "Nothing about you. Gleamglass has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives your settings or any other data, and nothing is sold or shared.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: the style, palette, speed and segment count you last chose, the sleep timer and night dimming settings, and a small count that decides when to ask for a rating.",
+          "Uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Gleamglass asks for no Android permissions at all. It cannot access the internet, the camera, the microphone, your contacts, your photos, your files or your location.",
+        ],
+      },
+      {
+        title: "Links Out Of The App",
+        content: [
+          "Rate Gleamglass and More apps open the Amazon Appstore on your device, or its web page in a browser. What happens there is covered by Amazon's own privacy notice. Gleamglass passes nothing about you along.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Gleamglass is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Gleamglass collects no information from anyone, including children.",
+        ],
+      },
+      {
+        title: "Changes And Contact",
+        content: [
+          "If a later version of Gleamglass changes any of this, this page will be updated before that version is released.",
+          "Questions about privacy in Gleamglass can be sent through the contact form on this website.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
