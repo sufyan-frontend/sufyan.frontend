@@ -8213,6 +8213,151 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "atticreel",
+    name: "Atticreel",
+    updated: "December 2026",
+    description:
+      "What Atticreel, the player for the best moments of your home videos on TVs, tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no online service. Your videos stay on your device.",
+    intro:
+      "Atticreel looks through your own videos, finds the moments worth seeing and plays them one after the other. All of this happens on your own device, and your videos stay where they are. The app has no account and no servers. This page sets out what it uses, what it keeps on the device, and when it uses your home network.",
+    sections: [
+      {
+        title: "What Atticreel Collects",
+        content: [
+          "Nothing about you. Atticreel has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives your videos or any other data, and nothing is sold or shared.",
+        ],
+      },
+      {
+        title: "Your Videos",
+        content: [
+          "When you want to use your own videos, Android asks you whether the app may see them. The app then lists the videos of the device and of USB drives by folder, and shows the albums you tick. It reads them where they are and does not change, move or delete them.",
+          "To find good moments, the app looks at single pictures and at the loudness of the sound of the videos in the albums you ticked. It checks how clear a picture is, whether something moves and whether there is a face in it. This happens on the device; the app does not know who somebody is, does not understand what is said, and keeps nothing about faces or voices. What it keeps for each video is a short list of times, such as 2 minutes 10 seconds, and how good that spot is.",
+          "To show the year of a video, the app uses its file name and the date it was recorded. It does not read or keep the place where a video was recorded.",
+          "If you say no, the rest of the app still works with the sample movies and with videos from a phone.",
+          "If you choose Keep it, the app saves that one moment as a short video of its own in the folder Atticreel among the videos of your device. On older Android versions it asks for the permission to save files first.",
+        ],
+      },
+      {
+        title: "Videos From A Phone",
+        content: [
+          "If you open the screen From a phone, the app shows a square code and opens a small web page inside your home network. Someone in the same Wi-Fi who has the code can send videos to that screen with the camera and browser of their phone.",
+          "These videos go directly from the phone to the device that runs Atticreel and are kept there in the app's own private storage. They do not travel over the internet and no other company is involved. The page works only while that screen is open, and its address contains a random key that is new every time the app starts.",
+          "Inside your home network the videos are sent without encryption, as is usual between devices at home. Please use a Wi-Fi you trust.",
+        ],
+      },
+      {
+        title: "Network Permissions",
+        content: [
+          "The app asks for network access only for the page described above and to find out the address of the device in your home network. It never contacts a server on the internet.",
+          "The app does not use the camera, the microphone or your contacts, and it does not ask for your location.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: your settings, which videos you left out, the moments you love and the ones you never want to see again, the lists of times described above, the videos that came from a phone, and a small count that decides when to ask for a rating.",
+          "The app's data is excluded from device backups. You can delete the videos from a phone in the app. Uninstalling the app deletes everything it kept; your videos on the device and on USB drives, and the moments you kept, are not touched.",
+        ],
+      },
+      {
+        title: "Links Out Of The App",
+        content: [
+          "Rate Atticreel and More apps open the Amazon Appstore on your device, or its web page in a browser. What happens there is covered by Amazon's own privacy notice. Atticreel passes nothing about you along.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Atticreel is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Atticreel collects no information from anyone, including children.",
+        ],
+      },
+      {
+        title: "Changes And Contact",
+        content: [
+          "If a later version of Atticreel changes any of this, this page will be updated before that version is released.",
+          "Questions about privacy in Atticreel can be sent through the contact form on this website.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "supperslate",
+    name: "Supperslate",
+    updated: "December 2026",
+    description:
+      "What Supperslate, the weekly meal planner and recipe board for TVs, tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no online service. Your plans, lists and dishes stay on your device.",
+    intro:
+      "Supperslate shows what there is to eat this week, writes the shopping list and leads you through the recipes. All of this happens on your own device. The app has no account and no servers. This page sets out what it keeps on the device, and when it uses your home network.",
+    sections: [
+      {
+        title: "What Supperslate Collects",
+        content: [
+          "Nothing about you. Supperslate has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives your plans, lists, dishes or any other data, and nothing is sold or shared.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: the dishes on your board, the shopping list and what you ticked off, the dishes you wrote yourself and their photos, your favorites, your settings, such as the number of people and what you don't eat, and a small count that decides when to ask for a rating.",
+          "What you choose under What you don't eat is used for one thing only: to leave out dishes. It never leaves the device.",
+          "Days that lie more than about two months back are deleted from the board by themselves. The app's data is excluded from device backups. Uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "The Page For A Phone",
+        content: [
+          "If you open the screen On your phone, the app shows a square code and opens a small web page inside your home network. Someone in the same Wi-Fi who has the code can read, copy and tick off the shopping list there, add something to it, and write a dish of your own, with a photo if they like.",
+          "All of this goes directly between the phone and the device that runs Supperslate. It does not travel over the internet and no other company is involved. The page works only while that screen is open, and its address contains a random key that is new every time the app starts.",
+          "Inside your home network the page is sent without encryption, as is usual between devices at home. Please use a Wi-Fi you trust.",
+        ],
+      },
+      {
+        title: "Sharing The List",
+        content: [
+          "On tablets and phones, Share the list hands the list as plain text to an app you choose, such as your messages or notes. From there on, that app's own privacy policy applies.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "The app asks for network access only for the page described above and to find out the address of the device in your home network. It never contacts a server on the internet.",
+          "The app does not use the camera, the microphone or your contacts, it does not look at your photos or files, and it does not ask for your location.",
+        ],
+      },
+      {
+        title: "Links Out Of The App",
+        content: [
+          "Rate Supperslate and More apps open the Amazon Appstore on your device, or its web page in a browser. What happens there is covered by Amazon's own privacy notice. Supperslate passes nothing about you along.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Supperslate is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Supperslate collects no information from anyone, including children.",
+        ],
+      },
+      {
+        title: "Changes And Contact",
+        content: [
+          "If a later version of Supperslate changes any of this, this page will be updated before that version is released.",
+          "Questions about privacy in Supperslate can be sent through the contact form on this website.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
