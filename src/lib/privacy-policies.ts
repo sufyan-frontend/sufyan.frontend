@@ -8140,6 +8140,79 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "easelwren",
+    name: "Easelwren",
+    updated: "December 2026",
+    description:
+      "What Easelwren, the painter of your photos for TVs, tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no online service. Your photos stay on your device.",
+    intro:
+      "Easelwren paints your photos on the screen, stroke by stroke. The painting is worked out on your own device, and your photos stay there. The app has no account and no servers. This page sets out what it uses, what it keeps on the device, and when it uses your home network.",
+    sections: [
+      {
+        title: "What Easelwren Collects",
+        content: [
+          "Nothing about you. Easelwren has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives your photos or any other data, and nothing is sold or shared.",
+        ],
+      },
+      {
+        title: "Your Photos",
+        content: [
+          "When you want to use your own photos, Android asks you whether the app may see them. The app then lists the photos of the device and of USB drives by folder, and shows the albums you tick. It reads them where they are and does not change, move or delete them. So that the next start is quick, it keeps very small copies of them in its own private storage, never more than 2,400.",
+          "To paint faces with finer strokes, the app looks for the places of faces in a photo. This happens on the device while the photo is painted; the app does not know who somebody is, and it keeps nothing about faces. To show the month below a picture, it uses the date the photo was taken. It does not read or keep the place where a photo was taken.",
+          "If you say no, the rest of the app still works with the sample photos and photos from a phone.",
+          "If you choose Keep this painting as a picture, the app saves that one picture in the folder Easelwren among the pictures of your device. On older Android versions it asks for the permission to save files first.",
+        ],
+      },
+      {
+        title: "Photos From A Phone",
+        content: [
+          "If you open the screen From a phone, the app shows a square code and opens a small web page inside your home network. Someone in the same Wi-Fi who has the code can send photos to that screen with the camera and browser of their phone.",
+          "These photos go directly from the phone to the device that runs Easelwren and are kept there in the app's own private storage. They do not travel over the internet and no other company is involved. The page works only while that screen is open, and its address contains a random key that is new every time the app starts.",
+          "Inside your home network the photos are sent without encryption, as is usual between devices at home. Please use a Wi-Fi you trust.",
+        ],
+      },
+      {
+        title: "Network Permissions",
+        content: [
+          "The app asks for network access only for the page described above and to find out the address of the device in your home network. It never contacts a server on the internet.",
+          "The app does not use the camera, the microphone or your contacts, and it does not ask for your location.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: your settings, which photos you left out, the photos that came from a phone, the small copies described above, and a small count that decides when to ask for a rating.",
+          "The app's data is excluded from device backups. You can delete the photos from a phone in the app. Uninstalling the app deletes everything it kept; your photos on the device and on USB drives, and the paintings you kept, are not touched.",
+        ],
+      },
+      {
+        title: "Links Out Of The App",
+        content: [
+          "Rate Easelwren and More apps open the Amazon Appstore on your device, or its web page in a browser. What happens there is covered by Amazon's own privacy notice. Easelwren passes nothing about you along.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Easelwren is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Easelwren collects no information from anyone, including children.",
+        ],
+      },
+      {
+        title: "Changes And Contact",
+        content: [
+          "If a later version of Easelwren changes any of this, this page will be updated before that version is released.",
+          "Questions about privacy in Easelwren can be sent through the contact form on this website.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
