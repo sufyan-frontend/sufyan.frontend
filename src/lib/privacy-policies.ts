@@ -8463,6 +8463,62 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "yeartide",
+    name: "Yeartide",
+    updated: "December 2026",
+    description:
+      "What Yeartide, the seasonal art frame app for TVs, tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking and no internet connection. Your favorites and settings stay on your device.",
+    intro:
+      "Yeartide shows framed museum paintings that fit the season, the hour and the holidays. All paintings are inside the app. The app has no internet permission and no servers. This page sets out what it keeps on the device and what it does not do.",
+    sections: [
+      {
+        title: "What Yeartide Collects",
+        content: [
+          "Nothing about you. Yeartide has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives your settings or any other data, and nothing is sold or shared.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: your favorite and hidden pictures, the frame, wall, sound, clock, brightness and timing you chose, the country whose holidays you want to see, and a small count that decides when to ask for a rating.",
+          "At the first start the app suggests a country from the region set on your device. It does not use your location, and you can change the country in Settings.",
+          "Uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Yeartide asks for no Android permissions at all. It cannot access the internet, the camera, the microphone, your contacts, your photos, your files or your location.",
+        ],
+      },
+      {
+        title: "Links Out Of The App",
+        content: [
+          "Rate Yeartide and More apps open the Amazon Appstore on your device, or its web page in a browser. What happens there is covered by Amazon's own privacy notice. Yeartide passes nothing about you along.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Yeartide is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Yeartide collects no information from anyone, including children.",
+        ],
+      },
+      {
+        title: "Changes And Contact",
+        content: [
+          "If a later version of Yeartide changes any of this, this page will be updated before that version is released.",
+          "Questions about privacy in Yeartide can be sent through the contact form on this website.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
