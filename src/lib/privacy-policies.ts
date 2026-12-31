@@ -8519,6 +8519,68 @@ export const privacyPolicies: AppPrivacyPolicy[] = [
       },
     ],
   },
+  {
+    slug: "beatlantern",
+    name: "Beatlantern",
+    updated: "December 2026",
+    description:
+      "What Beatlantern, the party lights app for TVs, tablets and phones, does and does not collect. It collects nothing: no account, no ads, no tracking, no microphone and no internet connection. Your parties and settings stay on your device.",
+    intro:
+      "Beatlantern fills a screen with party lights that move with the beat of its own songs, or with a beat you tap. Lights and music are made by the device itself. The app has no internet permission and no servers. This page sets out what it keeps on the device and what it does not do.",
+    sections: [
+      {
+        title: "What Beatlantern Collects",
+        content: [
+          "Nothing about you. Beatlantern has no accounts, no sign-in, no analytics, no advertising, no crash reporting and no tracking of any kind. The developer never receives your settings or any other data, and nothing is sold or shared.",
+        ],
+      },
+      {
+        title: "Your Own Music",
+        content: [
+          "Beatlantern does not listen. It has no microphone permission. When you play your own music, you show the lights the beat by pressing a button, and only the number of beats a minute is kept on the device.",
+          "At its first start the app asks the device whether something else is playing at the moment, so that it does not play over it. It does not learn what is playing.",
+        ],
+      },
+      {
+        title: "What Stays On The Device",
+        content: [
+          "In the app's own private storage: the parties you keep and a small picture of each, the lights, colors, music, volume, brightness and timing you chose, and a small count that decides when to ask for a rating.",
+          "Uninstalling the app deletes everything it kept.",
+        ],
+      },
+      {
+        title: "Permissions",
+        content: [
+          "Beatlantern asks for no Android permissions at all. It cannot access the internet, the camera, the microphone, your contacts, your photos, your files or your location.",
+        ],
+      },
+      {
+        title: "Links Out Of The App",
+        content: [
+          "Rate Beatlantern and More apps open the Amazon Appstore on your device, or its web page in a browser. What happens there is covered by Amazon's own privacy notice. Beatlantern passes nothing about you along.",
+        ],
+      },
+      {
+        title: "Payments",
+        content: [
+          "Beatlantern is a paid app sold through the Amazon Appstore. Amazon handles the purchase; the app never sees any payment details. There are no in-app purchases and no subscriptions.",
+        ],
+      },
+      {
+        title: "Children",
+        content: [
+          "Beatlantern collects no information from anyone, including children.",
+        ],
+      },
+      {
+        title: "Changes And Contact",
+        content: [
+          "If a later version of Beatlantern changes any of this, this page will be updated before that version is released.",
+          "Questions about privacy in Beatlantern can be sent through the contact form on this website.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPrivacyPolicy(slug: string): AppPrivacyPolicy | undefined {
